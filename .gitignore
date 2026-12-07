@@ -1,0 +1,94 @@
+# Two directories must never be committed. This file was the first commit in the
+# repo, before any data-collecting code existed.
+#
+#   private/   ID -> app name / trackId map, iTunes API cache, privacy policy
+#              snapshots, seller names, descriptions. App names never go into
+#              anything committed - only FRAME-001, APP-01..40, RES-01..15.
+#
+#   captures/  mitmproxy dumps, per-session JSONL, full request/response bodies,
+#              screenshots. All of it my own test-account content.
+#
+# `make doctor` re-checks both are ignored and fails loudly if not.
+
+private/
+captures/
+
+# also catch these anywhere in the tree, not just at the root, so a stray nested
+# one can't get staged by accident
+**/private/
+**/captures/
+
+# and the files themselves, in case they ever get moved
+id_map.csv
+**/id_map.csv
+*.mitm
+*.flows
+*.har
+policy_snapshot*
+*.ipa
+*.app/
+
+# Python
+.venv/
+.venv-mitm/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# uv / pip
+.uv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Secrets. No credentials in the repo, ever.
+.env
+.env.*
+!.env.example
+*.pem
+!**/mitmproxy-ca-cert.fingerprint
+*.key
+*.p12
+*.mobileconfig
+secrets.yaml
+credentials.json
+
+# macOS / editors
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Scratch
+scratch/
+tmp/
+*.tmp
+*.log
+!data/**/*.csv

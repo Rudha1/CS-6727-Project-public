@@ -1,0 +1,214 @@
+# Keyword lists for frame enumeration and auto-screening.
+#
+# Everything these produce is a candidate flag for me to confirm by hand, never
+# a decision. frame.py records the boolean and the exact substrings that matched
+# so a confirmation can be checked later. Nothing here excludes an app on its own.
+#
+# Matching is case-insensitive and word-boundary anchored, over the listing
+# description plus trackName (both kept in private/, never committed). A
+# trailing * matches any ending: "transcri*" catches transcribe, transcribes and
+# transcription.
+
+# AI terms, crossed with the per-category terms in categories.yaml, plus each
+# one on its own.
+ai_search_terms:
+  - "AI"
+  - "AI assistant"
+  - "AI chat"
+  - "chatbot"
+  - "GPT"
+  - "ChatGPT"
+  - "artificial intelligence"
+  - "AI photo"
+  - "AI writer"
+  - "AI tutor"
+  - "AI generator"
+  - "AI editor"
+  - "AI coach"
+  - "AI companion"
+  - "AI voice"
+  - "AI summary"
+  - "AI translate"
+  - "LLM"
+  - "text to image"
+  - "smart assistant"
+
+# core_ai_terms: the subset we actually cross with category terms. The full
+# 20 x 49 product is 980 queries, ~50 min at 20/min, and mostly redundant once
+# deduped. So frame.py runs in rounds:
+#   1. each ai_search_term on its own          (20)
+#   2. each core_ai_term x each category term  (343)
+#   3. the rest, only if the frame is still short or a category is thin
+# Every query lands in protocol/enumeration_procedure.md and every response is
+# cached, so re-runs fetch nothing.
+core_ai_terms:
+  - "AI"
+  - "AI assistant"
+  - "chatbot"
+  - "GPT"
+  - "artificial intelligence"
+  - "AI generator"
+  - "smart assistant"
+
+# ai_feature_candidate: the listing plausibly describes a consumer-facing AI
+# feature that sends user content off-device.
+ai_feature_keywords:
+  # Matching is word-boundary anchored (see frame.match_keywords), so the bare
+  # token "ai" is safe: it matches "AI assistant" but not "Thai", "aid", "air".
+  - "ai"
+  - "a.i."
+  - "artificial intelligence"
+  - "machine learning"
+  - "chatbot"
+  - "chat bot"
+  - "gpt"
+  - "chatgpt"
+  - "openai"
+  - "claude"
+  - "anthropic"
+  - "gemini"
+  - "llama"
+  - "mistral"
+  - "deepseek"
+  - "perplexity"
+  - "grok"
+  - "llm"
+  - "large language model"
+  - "generative"
+  - "text to image"
+  - "image generation"
+  - "smart reply"
+  - "auto-generate"
+  - "ai-powered"
+  - "ai powered"
+  - "powered by ai"
+  - "neural"
+  - "prompt"
+  # Revised 2026-10-21 after the rejected-app audit found 6 of 30 keyword-rejected
+  # apps eligible (over the 10% rule): exact-word matching missed "transcription"
+  # and "transcribes", and the rest describe OCR or recognition features without
+  # saying "AI". See data/frame/rejected_audit.json and subsample.json.
+  - "transcri*"
+  - "summari*"
+  - "ocr"
+  - "optical character recognition"
+  - "text recognition"
+  - "handwriting recognition"
+  - "speech recognition"
+  - "voice recognition"
+  - "image recognition"
+  - "intelligent"
+
+# on_device_claim_candidate: the listing claims processing stays local. This is
+# a stratification variable, so a false positive here mis-stratifies an app.
+# Confirm each one by hand.
+on_device_claim_keywords:
+  - "on-device"
+  - "on device"
+  - "ondevice"
+  - "offline"
+  - "never leaves your device"
+  - "never leave your device"
+  - "stays on your device"
+  - "stays on your phone"
+  - "processed locally"
+  - "local processing"
+  - "locally on your"
+  - "no internet required"
+  - "no internet connection required"
+  - "works without internet"
+  - "apple intelligence"
+  - "core ml"
+  - "coreml"
+  - "neural engine"
+  - "no data leaves"
+  - "no cloud"
+  - "without the cloud"
+
+# ambiguous_processing_claim: phrases that sound on-device but aren't. Private
+# Cloud Compute is a server. "private", "secure" and "encrypted" say nothing
+# about where processing happens. Flagged separately so marketing language can't
+# quietly land an app in the on_device stratum.
+ambiguous_processing_keywords:
+  - "private cloud compute"
+  - "privacy-first"
+  - "privacy first"
+  - "end-to-end encrypted"
+  - "end to end encrypted"
+  - "zero-knowledge"
+  - "your data is private"
+  - "we never store"
+  - "we don't store"
+  - "we do not store"
+  - "secure processing"
+  - "private ai"
+
+# subscription_gated_candidate: the listing hints AI features may be paywalled.
+# Not an exclusion - the criterion is that at least one AI feature works without
+# paying, and only a hands-on check settles that.
+subscription_keywords:
+  - "subscription"
+  - "subscriptions"
+  - "premium"
+  - "pro version"
+  - "free trial"
+  - "auto-renew"
+  - "auto renewable"
+  - "unlock"
+  - "upgrade to"
+  - "credits"
+  - "tokens"
+  - "paywall"
+  - "per month"
+  - "per year"
+  - "/month"
+  - "/year"
+
+# Provider mentions in the listing, label or policy. Feeds ai_mention_in_listing
+# and Tier 2 corroboration.
+provider_mention_keywords:
+  - "openai"
+  - "chatgpt"
+  - "gpt-3"
+  - "gpt-4"
+  - "gpt-5"
+  - "anthropic"
+  - "claude"
+  - "google gemini"
+  - "gemini"
+  - "vertex ai"
+  - "firebase ai"
+  - "azure openai"
+  - "deepseek"
+  - "mistral"
+  - "meta llama"
+  - "llama"
+  - "xai"
+  - "grok"
+  - "moonshot"
+  - "kimi"
+  - "qwen"
+  - "cohere"
+  - "perplexity"
+  - "elevenlabs"
+  - "replicate"
+  - "openrouter"
+  - "groq"
+  - "together ai"
+  - "stability ai"
+  - "stable diffusion"
+  - "third-party ai"
+  - "third party ai"
+
+# English UI screening. languageCodesISO2A has to contain EN.
+english_language_codes:
+  - "EN"
+  - "EN-GB"
+  - "EN-US"
+
+# kids_or_young_rating: a COPPA *candidate* flag, nothing more. An age rating is
+# not a child-directed determination under the FTC's multi-factor test. See
+# protocol/inclusion_criteria.md.
+young_content_ratings:
+  - "4+"
+  - "9+"

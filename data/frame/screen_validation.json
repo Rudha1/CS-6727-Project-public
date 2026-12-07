@@ -1,0 +1,97 @@
+{
+  "all_six_agree": {
+    "agree": 39,
+    "ci95": [
+      0.8711834051199223,
+      0.9955732825922052
+    ],
+    "rate": 0.975
+  },
+  "blind": false,
+  "branch": "stands",
+  "confusion_confirm_include": {
+    "llm_false_human_false": 1,
+    "llm_false_human_true": 0,
+    "llm_true_human_false": 1,
+    "llm_true_human_true": 38
+  },
+  "drawn_at": "2026-10-20T22:08:46Z",
+  "include_agreement": 0.975,
+  "labels": {
+    "draft+human": 40
+  },
+  "n": 40,
+  "n_changed_from_draft": 0,
+  "n_drawn": 40,
+  "per_field": {
+    "ai_centrality": {
+      "agree": 35,
+      "ci95": [
+        0.792003210797347,
+        0.972785898605735
+      ],
+      "n": 38,
+      "rate": 0.9210526315789473
+    },
+    "confirm_ai_feature": {
+      "agree": 40,
+      "ci95": [
+        0.9123754607496077,
+        1.0
+      ],
+      "n": 40,
+      "rate": 1.0
+    },
+    "confirm_ai_usable_unpaid": {
+      "agree": 40,
+      "ci95": [
+        0.9123754607496077,
+        1.0
+      ],
+      "n": 40,
+      "rate": 1.0
+    },
+    "confirm_english": {
+      "agree": 40,
+      "ci95": [
+        0.9123754607496077,
+        1.0
+      ],
+      "n": 40,
+      "rate": 1.0
+    },
+    "confirm_free": {
+      "agree": 40,
+      "ci95": [
+        0.9123754607496077,
+        1.0
+      ],
+      "n": 40,
+      "rate": 1.0
+    },
+    "confirm_include": {
+      "agree": 39,
+      "ci95": [
+        0.8711834051199223,
+        0.9955732825922052
+      ],
+      "n": 40,
+      "rate": 0.975
+    },
+    "confirm_on_device_claim": {
+      "agree": 40,
+      "ci95": [
+        0.9123754607496077,
+        1.0
+      ],
+      "n": 40,
+      "rate": 1.0
+    }
+  },
+  "pool_size": 70,
+  "prompt_sha": "a03cc58955499605",
+  "revise_at": 0.8,
+  "scored_at": "2026-10-21T00:59:54Z",
+  "seed": 20261020,
+  "stands_at": 0.9
+}

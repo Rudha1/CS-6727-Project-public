@@ -1,0 +1,49 @@
+# Pre-registered expectations — predictions, not data.
+#
+# Fixed 2026-10-20, before the screening subsample was re-drawn and before any
+# LLM screening, sampling, label scrape, static scan or device session.
+# NOT REVISABLE. report.py prints each measured value beside its prediction and
+# flags the surprise band; it never prints a prediction as a result.
+# Definitions, denominators and the static-prediction rule are in
+# protocol/expectations.md.
+
+registered: "2026-10-20"
+revisable: false
+
+expectations:
+  - id: minutes_per_app
+    measure: "Median minutes per device session, 10-app subset"
+    unit: minutes
+    expected: [10, 15]
+    surprise_above: 25
+
+  - id: tier3_rate
+    measure: "Share of device sessions ending Tier 3 (unresolved)"
+    unit: proportion
+    expected: [0.20, 0.35]
+    surprise_below: 0.10
+    surprise_above: 0.50
+
+  - id: static_agreement
+    measure: "Static prediction matches observed behaviour, resolved device apps"
+    unit: proportion
+    expected: [0.60, 0.80]
+    surprise_below: 0.40
+
+  - id: names_ai_provider
+    measure: "Sampled apps naming a third-party AI provider anywhere on the product page"
+    unit: proportion
+    expected: [0.0, 0.25]
+    surprise_above: 0.50
+
+  - id: dnc_while_transmitting
+    measure: "Device apps declaring Data Not Collected while user content reaches an AI recipient"
+    unit: proportion
+    expected: [0.10, 0.20]
+    surprise_if_zero: true
+
+  - id: aggregator_share
+    measure: "Device apps routing user content via an AI aggregator"
+    unit: proportion
+    expected: [0.10, 0.20]
+    surprise_above: 0.40

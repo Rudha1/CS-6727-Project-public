@@ -1,0 +1,31 @@
+# CS-6727 iOS third-party AI disclosure audit — Python 3.11+
+#
+# Pinned with lower bounds here; `make lock` writes requirements-lock.txt
+# (pip freeze) for byte-reproducible re-creation of the environment.
+#
+# NOTE ON mitmproxy: it lives in its own venv (.venv-mitm, requirements-mitm.txt).
+# mitmproxy 11.0.2 is the last release for Python 3.11 and pins h11<=0.14, while
+# the anthropic SDK needs h11>=0.16. src/audit/mitm_addon.py imports only the
+# standard library plus PyYAML so it runs there unmodified. See docs/environment.md.
+
+# --- core data handling ---
+pandas>=2.2,<3
+pydantic>=2.7,<3
+PyYAML>=6.0,<7
+
+# --- HTTP + App Store page parsing ---
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.2
+
+# --- LLM-assisted screening (key from ANTHROPIC_API_KEY, see .env.example) ---
+anthropic>=1.15,<2
+
+# --- static scan (Week 6 scaffold; IPA resource inspection only) ---
+lief>=0.15
+
+# --- numerics / sampling ---
+numpy>=1.26,<3
+
+# --- tests ---
+pytest>=8.2

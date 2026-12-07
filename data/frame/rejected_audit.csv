@@ -1,0 +1,61 @@
+frame_id,population,primary_genre,dev_scale,rejection_reason,confirm_free,confirm_english,confirm_ai_feature,confirm_ai_usable_unpaid,confirm_on_device_claim,confirm_include,ai_centrality,screening_notes,label_source,changed_from_draft
+FRAME-057,prefilter_exclude,Social Networking,large,prefilter,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-058,keyword_rejected,Health & Fitness,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-103,keyword_rejected,Education,small,no_ai_keyword,true,true,false,true,false,false,,X4 (draft),draft+human,false
+FRAME-1033,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1052,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1229,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1243,prefilter_exclude,Productivity,small,prefilter,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1246,prefilter_exclude,Photo & Video,small,prefilter,true,true,true,false,false,false,,X3 (draft),draft+human,false
+FRAME-135,keyword_rejected,Lifestyle,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-1367,keyword_rejected,Utilities,small,no_ai_keyword,true,true,false,true,false,false,,X4 (draft),draft+human,false
+FRAME-1527,keyword_rejected,Productivity,small,no_ai_keyword,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1531,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1535,prefilter_exclude,Lifestyle,small,prefilter,true,true,true,true,false,true,ai_feature,,draft+human,false
+FRAME-1568,prefilter_include,Education,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1603,prefilter_include,Utilities,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1608,keyword_rejected,Productivity,small,not_free,false,true,true,true,true,false,,X1 (draft),draft+human,false
+FRAME-1694,prefilter_include,Lifestyle,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1741,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1749,prefilter_exclude,Productivity,small,prefilter,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1800,prefilter_exclude,Photo & Video,small,prefilter,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-1807,keyword_rejected,Photo & Video,small,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-1826,keyword_rejected,Utilities,small,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-2012,prefilter_exclude,Health & Fitness,small,prefilter,true,true,true,true,false,true,ai_feature,,draft+human,false
+FRAME-2119,keyword_rejected,Productivity,small,no_ai_keyword,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-2134,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-2145,keyword_rejected,Health & Fitness,small,no_ai_keyword,,,,,,false,,"X8 delisted (App Store 404, checked 2026-10-21)",human,false
+FRAME-2155,prefilter_exclude,Utilities,small,prefilter,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-2194,prefilter_exclude,Social Networking,small,prefilter,true,true,true,true,false,true,ai_feature,,draft+human,false
+FRAME-2196,keyword_rejected,Health & Fitness,small,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-220,keyword_rejected,Lifestyle,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-2275,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-2344,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-2398,prefilter_exclude,Education,small,prefilter,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-2399,prefilter_exclude,Utilities,small,prefilter,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-243,keyword_rejected,Education,large,no_ai_keyword,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-257,keyword_rejected,Productivity,small,no_ai_keyword,true,true,false,true,false,false,,X4 (draft),draft+human,false
+FRAME-271,keyword_rejected,Health & Fitness,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-293,keyword_rejected,Social Networking,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-319,keyword_rejected,Education,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-338,keyword_rejected,Utilities,large,no_ai_keyword,true,true,true,true,false,true,ai_feature,,draft+human,false
+FRAME-356,keyword_rejected,Lifestyle,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-387,prefilter_exclude,Productivity,large,prefilter,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-409,keyword_rejected,Social Networking,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-463,prefilter_include,Education,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-464,keyword_rejected,Lifestyle,small,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-505,keyword_rejected,Lifestyle,small,no_ai_keyword,true,true,false,true,false,false,,X4 (draft),draft+human,false
+FRAME-533,prefilter_include,Social Networking,small,prefilter+llm,true,true,true,true,false,true,ai_feature,,draft+human,false
+FRAME-538,keyword_rejected,Health & Fitness,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-573,prefilter_exclude,Utilities,small,prefilter,true,true,false,true,false,false,,X4 (draft),draft+human,false
+FRAME-597,keyword_rejected,Education,small,no_ai_keyword,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-611,prefilter_exclude,Photo & Video,large,prefilter,true,true,true,true,false,true,ai_feature,,draft+human,false
+FRAME-616,prefilter_exclude,Photo & Video,large,prefilter,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-670,keyword_rejected,Productivity,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-682,keyword_rejected,Education,small,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-689,keyword_rejected,Photo & Video,small,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-695,keyword_rejected,Utilities,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-718,keyword_rejected,Productivity,small,no_ai_keyword,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-744,keyword_rejected,Photo & Video,large,no_ai_keyword,true,true,false,false,false,false,,X4 (draft),draft+human,false
+FRAME-893,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false
+FRAME-917,prefilter_include,Productivity,small,prefilter+llm,true,true,true,true,false,true,ai_first,,draft+human,false

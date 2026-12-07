@@ -1,0 +1,93 @@
+{
+  "ci95_high": 0.3731,
+  "ci95_low": 0.095,
+  "drawn_at": "2026-10-05T00:56:23Z",
+  "false_negative_ids": [
+    "FRAME-1527",
+    "FRAME-2119",
+    "FRAME-243",
+    "FRAME-338",
+    "FRAME-597",
+    "FRAME-718"
+  ],
+  "false_negatives_by_reason": {
+    "no_ai_keyword": 6
+  },
+  "n_drawn": 30,
+  "n_false_negative": 6,
+  "n_screened": 30,
+  "pool_size": 718,
+  "populations": {
+    "keyword_rejected": {
+      "ci95_high": 0.3731,
+      "ci95_low": 0.095,
+      "error": "should have been included",
+      "error_ids": [
+        "FRAME-1527",
+        "FRAME-2119",
+        "FRAME-243",
+        "FRAME-338",
+        "FRAME-597",
+        "FRAME-718"
+      ],
+      "n": 30,
+      "n_changed_from_draft": 0,
+      "n_draft_confirmed": 29,
+      "n_error": 6,
+      "rate": 0.2
+    },
+    "prefilter_exclude": {
+      "ci95_high": 0.891,
+      "ci95_low": 0.4805,
+      "error": "should have been included",
+      "error_ids": [
+        "FRAME-1243",
+        "FRAME-1535",
+        "FRAME-1749",
+        "FRAME-1800",
+        "FRAME-2012",
+        "FRAME-2155",
+        "FRAME-2194",
+        "FRAME-2398",
+        "FRAME-2399",
+        "FRAME-387",
+        "FRAME-611"
+      ],
+      "n": 15,
+      "n_changed_from_draft": 0,
+      "n_draft_confirmed": 15,
+      "n_error": 11,
+      "rate": 0.7333
+    },
+    "prefilter_include": {
+      "ci95_high": 0.2039,
+      "ci95_low": 0.0,
+      "error": "should have been excluded",
+      "error_ids": [],
+      "n": 15,
+      "n_changed_from_draft": 0,
+      "n_draft_confirmed": 15,
+      "n_error": 0,
+      "rate": 0.0
+    }
+  },
+  "rate": 0.2,
+  "revise_keywords": true,
+  "scored_at": "2026-10-21T00:59:57Z",
+  "seed": 20260915,
+  "threshold": 0.1,
+  "tier_draws": {
+    "prefilter_exclude": {
+      "drawn_at": "2026-10-20T22:08:46Z",
+      "n_drawn": 15,
+      "pool_size": 55,
+      "seed": 20261020
+    },
+    "prefilter_include": {
+      "drawn_at": "2026-10-20T22:08:46Z",
+      "n_drawn": 15,
+      "pool_size": 20,
+      "seed": 20261020
+    }
+  }
+}

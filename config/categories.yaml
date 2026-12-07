@@ -1,0 +1,61 @@
+# The seven App Store categories in scope, with their genre IDs.
+#
+# Genre IDs feed the legacy per-genre chart feed:
+#   https://itunes.apple.com/us/rss/topfreeapplications/limit=100/genre={id}/json
+#
+# Checked 2026-09-20: that legacy feed still works and returns properly
+# genre-scoped entries. The current generator at rss.marketingtools.apple.com has
+# no per-genre variant - the genre path 404s - so it's only useful as a
+# cross-check on the overall top-free list. frame.py writes all of this into
+# protocol/enumeration_procedure.md automatically.
+#
+# The legacy feed caps at 100 entries per genre no matter what limit you pass.
+# 7 x 100 = 700 chart candidates max, so search carries most of the frame.
+
+storefront: us
+country: us
+language: en
+
+chart:
+  legacy_url: "https://itunes.apple.com/us/rss/topfreeapplications/limit={limit}/genre={genre_id}/json"
+  legacy_limit: 200          # requested; Apple caps the response at 100
+  legacy_observed_cap: 100
+  crosscheck_url: "https://rss.marketingtools.apple.com/api/v2/us/apps/top-free/100/apps.json"
+  crosscheck_supports_genre: false
+
+search:
+  url: "https://itunes.apple.com/search"
+  entity: software
+  limit: 200                 # Apple frequently returns fewer; dedupe handles it
+
+lookup:
+  url: "https://itunes.apple.com/lookup"
+
+categories:
+  - name: Productivity
+    genre_id: 6007
+    terms: ["productivity", "notes", "writing", "email", "document", "meeting notes", "task manager"]
+
+  - name: Photo & Video
+    genre_id: 6008
+    terms: ["photo editor", "video editor", "photo", "headshot", "image generator", "avatar", "upscale"]
+
+  - name: Education
+    genre_id: 6017
+    terms: ["homework", "study", "tutor", "language learning", "math solver", "flashcards", "essay"]
+
+  - name: Health & Fitness
+    genre_id: 6013
+    terms: ["fitness", "workout", "nutrition", "calorie", "meditation", "sleep", "symptom"]
+
+  - name: Lifestyle
+    genre_id: 6012
+    terms: ["recipe", "fashion", "horoscope", "interior design", "dating", "journal", "shopping assistant"]
+
+  - name: Social Networking
+    genre_id: 6005
+    terms: ["social", "companion", "chat", "friends", "community", "messaging", "roleplay"]
+
+  - name: Utilities
+    genre_id: 6002
+    terms: ["scanner", "translator", "calculator", "voice recorder", "transcribe", "pdf", "search"]

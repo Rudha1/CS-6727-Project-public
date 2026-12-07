@@ -1,0 +1,708 @@
+app_id,section,data_category,data_type,purpose,source,retrieved_at
+APP-01,data_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_linked_to_you,Usage Data,Advertising Data,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_linked_to_you,Usage Data,Advertising Data,Product Personalization,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Product Personalization,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Third-Party Advertising,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Identifiers,Device ID,Product Personalization,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Other Usage Data,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Other Usage Data,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Other Usage Data,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Other Usage Data,Product Personalization,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Other Usage Data,Third-Party Advertising,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Product Interaction,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,User Content,Customer Support,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_not_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:36:39Z
+APP-01,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:36:39Z
+APP-02,data_not_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:37:33Z
+APP-03,data_not_collected,,,,scraped,2026-10-20T17:39:27Z
+APP-04,data_linked_to_you,Contact Info,Email Address,Product Personalization,scraped,2026-10-20T17:40:31Z
+APP-04,data_linked_to_you,Contact Info,Name,Product Personalization,scraped,2026-10-20T17:40:31Z
+APP-04,data_not_linked_to_you,User Content,Audio Data,Product Personalization,scraped,2026-10-20T17:40:31Z
+APP-05,data_linked_to_you,Contact Info,Email Address,Analytics,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Contact Info,Email Address,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Identifiers,Device ID,Product Personalization,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Purchases,Purchase History,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,Purchases,Purchase History,Product Personalization,scraped,2026-10-21T01:11:00Z
+APP-05,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Identifiers,User ID,Other Purposes,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Usage Data,Advertising Data,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Usage Data,Advertising Data,Product Personalization,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Usage Data,Other Usage Data,Analytics,scraped,2026-10-21T01:11:00Z
+APP-05,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-21T01:11:00Z
+APP-05,data_used_to_track_you,Identifiers,,,scraped,2026-10-21T01:11:00Z
+APP-06,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-21T01:11:03Z
+APP-06,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-21T01:11:03Z
+APP-07,data_linked_to_you,Contact Info,Email Address,Analytics,scraped,2026-10-21T01:10:10Z
+APP-07,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-21T01:10:10Z
+APP-07,data_linked_to_you,User Content,Photos or Videos,Other Purposes,scraped,2026-10-21T01:10:10Z
+APP-07,data_not_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-21T01:10:10Z
+APP-07,data_not_linked_to_you,User Content,Emails or Text Messages,Other Purposes,scraped,2026-10-21T01:10:10Z
+APP-07,data_used_to_track_you,Identifiers,,,scraped,2026-10-21T01:10:10Z
+APP-08,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Contact Info,Email Address,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Health & Fitness,Fitness,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Health & Fitness,Fitness,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Health & Fitness,Fitness,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Health & Fitness,Health,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Health & Fitness,Health,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Health & Fitness,Health,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,Device ID,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Location,Coarse Location,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Location,Coarse Location,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Location,Coarse Location,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Location,Coarse Location,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Purchases,Purchase History,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Purchases,Purchase History,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Search History,Search History,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Search History,Search History,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Search History,Search History,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Sensitive Info,Sensitive Info,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Sensitive Info,Sensitive Info,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Sensitive Info,Sensitive Info,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Usage Data,Product Interaction,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,User Content,Customer Support,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,User Content,Customer Support,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,User Content,Other User Content,Analytics,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-21T01:11:09Z
+APP-08,data_used_to_track_you,Identifiers,,,scraped,2026-10-21T01:11:09Z
+APP-08,data_used_to_track_you,Location,,,scraped,2026-10-21T01:11:09Z
+APP-08,data_used_to_track_you,Purchases,,,scraped,2026-10-21T01:11:09Z
+APP-08,data_used_to_track_you,Usage Data,,,scraped,2026-10-21T01:11:09Z
+APP-09,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Contact Info,Other User Contact Info,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Contact Info,Phone Number,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Contact Info,Physical Address,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Diagnostics,Performance Data,Third-Party Advertising,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Health & Fitness,Health,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Location,Coarse Location,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Usage Data,Advertising Data,Third-Party Advertising,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:42:34Z
+APP-09,data_not_linked_to_you,Diagnostics,Crash Data,Third-Party Advertising,scraped,2026-10-20T17:42:34Z
+APP-09,data_not_linked_to_you,Health & Fitness,Fitness,App Functionality,scraped,2026-10-20T17:42:34Z
+APP-09,data_not_linked_to_you,Location,Coarse Location,Analytics,scraped,2026-10-20T17:42:34Z
+APP-09,data_not_linked_to_you,Location,Coarse Location,Third-Party Advertising,scraped,2026-10-20T17:42:34Z
+APP-09,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:42:34Z
+APP-09,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:42:34Z
+APP-10,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Contact Info,Email Address,Developer's Advertising or Marketing,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,User Content,Other User Content,Analytics,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-20T17:37:26Z
+APP-10,data_linked_to_you,User Content,Other User Content,Product Personalization,scraped,2026-10-20T17:37:26Z
+APP-11,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T23:20:33Z
+APP-11,data_not_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T23:20:33Z
+APP-11,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T23:20:33Z
+APP-12,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:36:38Z
+APP-12,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:36:38Z
+APP-12,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:36:38Z
+APP-12,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:36:38Z
+APP-12,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:36:38Z
+APP-12,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:36:38Z
+APP-12,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:36:38Z
+APP-13,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Search History,Search History,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Search History,Search History,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,User Content,Customer Support,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,User Content,Customer Support,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:38:29Z
+APP-13,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T17:38:29Z
+APP-13,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:38:29Z
+APP-14,data_linked_to_you,Contact Info,Email Address,Developer's Advertising or Marketing,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Usage Data,Advertising Data,Developer's Advertising or Marketing,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-14,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Location,Coarse Location,Analytics,scraped,2026-10-20T17:39:38Z
+APP-14,data_not_linked_to_you,Purchases,Purchase History,Developer's Advertising or Marketing,scraped,2026-10-20T17:39:38Z
+APP-14,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:39:38Z
+APP-14,data_used_to_track_you,Purchases,,,scraped,2026-10-20T17:39:38Z
+APP-14,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:39:38Z
+APP-15,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:39:38Z
+APP-15,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-15,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-20T17:39:38Z
+APP-15,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:39:38Z
+APP-15,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:39:38Z
+APP-15,data_not_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:39:38Z
+APP-15,data_not_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-15,data_not_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-20T17:39:38Z
+APP-15,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:39:38Z
+APP-15,data_not_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:39:38Z
+APP-15,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:39:38Z
+APP-16,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Diagnostics,Crash Data,Third-Party Advertising,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Third-Party Advertising,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Diagnostics,Performance Data,Third-Party Advertising,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Usage Data,Advertising Data,Third-Party Advertising,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:41:37Z
+APP-16,data_not_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T17:41:37Z
+APP-16,data_used_to_track_you,Diagnostics,,,scraped,2026-10-20T17:41:37Z
+APP-16,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:41:37Z
+APP-16,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:41:37Z
+APP-17,data_linked_to_you,Contact Info,Other User Contact Info,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,User Content,Customer Support,Analytics,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,User Content,Customer Support,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,User Content,Customer Support,Other Purposes,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-21T01:11:59Z
+APP-17,data_used_to_track_you,Identifiers,,,scraped,2026-10-21T01:11:59Z
+APP-18,data_linked_to_you,Contact Info,Email Address,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Email Address,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Email Address,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Email Address,Third-Party Advertising,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Phone Number,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Phone Number,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Phone Number,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Contact Info,Phone Number,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Coarse Location,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Coarse Location,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Coarse Location,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Coarse Location,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Precise Location,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Precise Location,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Precise Location,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Location,Precise Location,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Search History,Search History,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Search History,Search History,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Search History,Search History,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Search History,Search History,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Advertising Data,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Advertising Data,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Advertising Data,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Advertising Data,Third-Party Advertising,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Product Interaction,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Identifiers,Device ID,Product Personalization,scraped,2026-10-20T17:36:24Z
+APP-18,data_not_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T17:36:24Z
+APP-18,data_used_to_track_you,Contact Info,,,scraped,2026-10-20T17:36:24Z
+APP-18,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:36:24Z
+APP-18,data_used_to_track_you,Location,,,scraped,2026-10-20T17:36:24Z
+APP-18,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:36:24Z
+APP-19,data_not_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:36:32Z
+APP-19,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:36:32Z
+APP-19,data_not_linked_to_you,User Content,Other User Content,Analytics,scraped,2026-10-20T17:36:32Z
+APP-19,data_not_linked_to_you,User Content,Other User Content,Other Purposes,scraped,2026-10-20T17:36:32Z
+APP-19,data_not_linked_to_you,User Content,Other User Content,Third-Party Advertising,scraped,2026-10-20T17:36:32Z
+APP-20,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:33Z
+APP-20,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-20T17:36:33Z
+APP-20,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-20T17:36:33Z
+APP-20,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:36:33Z
+APP-20,data_not_linked_to_you,Location,Coarse Location,Developer's Advertising or Marketing,scraped,2026-10-20T17:36:33Z
+APP-20,data_not_linked_to_you,Other Data,Other Data Types,Other Purposes,scraped,2026-10-20T17:36:33Z
+APP-20,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:36:33Z
+APP-20,data_not_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:36:33Z
+APP-20,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:36:33Z
+APP-20,data_used_to_track_you,Location,,,scraped,2026-10-20T17:36:33Z
+APP-21,data_not_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:09:59Z
+APP-21,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-21T01:09:59Z
+APP-21,data_used_to_track_you,Identifiers,,,scraped,2026-10-21T01:09:59Z
+APP-22,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-22,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-22,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:36:36Z
+APP-22,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Usage Data,Other Usage Data,Analytics,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Usage Data,Other Usage Data,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:36:36Z
+APP-22,data_not_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:36:36Z
+APP-23,data_not_collected,,,,scraped,2026-10-20T17:37:24Z
+APP-24,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Contact Info,Phone Number,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Contacts,Contacts,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Location,Coarse Location,Analytics,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T17:37:25Z
+APP-24,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-20T17:37:25Z
+APP-24,data_not_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:37:25Z
+APP-24,data_not_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T17:37:25Z
+APP-24,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:37:25Z
+APP-25,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:37:33Z
+APP-25,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:37:33Z
+APP-25,data_not_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-20T17:37:33Z
+APP-26,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:37:39Z
+APP-26,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:37:39Z
+APP-26,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:37:39Z
+APP-26,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:37:39Z
+APP-26,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-20T17:37:39Z
+APP-26,data_linked_to_you,Usage Data,Advertising Data,Developer's Advertising or Marketing,scraped,2026-10-20T17:37:39Z
+APP-26,data_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-20T17:37:39Z
+APP-26,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:37:39Z
+APP-26,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:37:39Z
+APP-26,data_not_linked_to_you,Usage Data,Other Usage Data,Analytics,scraped,2026-10-20T17:37:39Z
+APP-26,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:37:39Z
+APP-26,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:37:39Z
+APP-27,data_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:39:30Z
+APP-27,data_linked_to_you,Diagnostics,Crash Data,Third-Party Advertising,scraped,2026-10-20T17:39:30Z
+APP-27,data_used_to_track_you,Diagnostics,,,scraped,2026-10-20T17:39:30Z
+APP-28,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T23:21:06Z
+APP-28,data_not_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-20T23:21:06Z
+APP-29,data_not_linked_to_you,Browsing History,Browsing History,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Contact Info,Email Address,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Contact Info,Name,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Contact Info,Phone Number,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Contact Info,Phone Number,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Purchases,Purchase History,Developer's Advertising or Marketing,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,Usage Data,Product Interaction,Developer's Advertising or Marketing,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,User Content,Audio Data,Analytics,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_not_linked_to_you,User Content,Emails or Text Messages,App Functionality,scraped,2026-10-21T01:10:08Z
+APP-29,data_used_to_track_you,Identifiers,,,scraped,2026-10-21T01:10:08Z
+APP-29,data_used_to_track_you,Purchases,,,scraped,2026-10-21T01:10:08Z
+APP-29,data_used_to_track_you,Usage Data,,,scraped,2026-10-21T01:10:08Z
+APP-30,data_linked_to_you,Contact Info,Email Address,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Contact Info,Email Address,Product Personalization,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Contact Info,Name,Product Personalization,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Contact Info,Phone Number,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Contact Info,Physical Address,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Contacts,Contacts,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Identifiers,Device ID,Product Personalization,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Location,Coarse Location,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Location,Coarse Location,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Other Data,Other Data Types,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Other Data,Other Data Types,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Other Data,Other Data Types,Product Personalization,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,User Content,Customer Support,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,User Content,Customer Support,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,User Content,Other User Content,Product Personalization,scraped,2026-10-20T17:40:37Z
+APP-30,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:40:37Z
+APP-30,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T17:40:37Z
+APP-30,data_not_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-20T17:40:37Z
+APP-31,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:40:39Z
+APP-31,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:40:39Z
+APP-31,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:40:39Z
+APP-31,data_not_linked_to_you,Usage Data,Other Usage Data,Analytics,scraped,2026-10-20T17:40:39Z
+APP-31,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:40:39Z
+APP-31,data_not_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T17:40:39Z
+APP-31,data_not_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-20T17:40:39Z
+APP-31,data_not_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T17:40:39Z
+APP-31,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:40:39Z
+APP-32,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Contact Info,Email Address,Product Personalization,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Contact Info,Name,Product Personalization,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Identifiers,User ID,Third-Party Advertising,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Purchases,Purchase History,Developer's Advertising or Marketing,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Purchases,Purchase History,Third-Party Advertising,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Usage Data,Product Interaction,Developer's Advertising or Marketing,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-20T17:42:39Z
+APP-32,data_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T17:42:39Z
+APP-32,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:42:39Z
+APP-32,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:42:39Z
+APP-32,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_not_linked_to_you,User Content,Emails or Text Messages,App Functionality,scraped,2026-10-20T17:42:39Z
+APP-32,data_not_linked_to_you,User Content,Emails or Text Messages,Product Personalization,scraped,2026-10-20T17:42:39Z
+APP-32,data_used_to_track_you,Contact Info,,,scraped,2026-10-20T17:42:39Z
+APP-32,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:42:39Z
+APP-33,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T17:43:27Z
+APP-33,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T17:43:27Z
+APP-33,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T17:43:27Z
+APP-33,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:43:27Z
+APP-33,data_linked_to_you,User Content,Photos or Videos,Product Personalization,scraped,2026-10-20T17:43:27Z
+APP-33,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:43:27Z
+APP-33,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:43:27Z
+APP-33,data_not_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-20T17:43:27Z
+APP-33,data_not_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T17:43:27Z
+APP-33,data_not_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T17:43:27Z
+APP-33,data_used_to_track_you,Usage Data,,,scraped,2026-10-20T17:43:27Z
+APP-34,data_linked_to_you,Browsing History,Browsing History,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Browsing History,Browsing History,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Browsing History,Browsing History,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Browsing History,Browsing History,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Browsing History,Browsing History,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Browsing History,Browsing History,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Email Address,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Email Address,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Email Address,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Email Address,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Email Address,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Name,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Name,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Name,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Name,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Name,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Other User Contact Info,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Other User Contact Info,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Other User Contact Info,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Other User Contact Info,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Other User Contact Info,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Other User Contact Info,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Phone Number,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Phone Number,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Phone Number,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Phone Number,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Phone Number,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Phone Number,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Physical Address,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Physical Address,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Physical Address,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Physical Address,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Physical Address,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contact Info,Physical Address,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contacts,Contacts,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contacts,Contacts,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contacts,Contacts,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contacts,Contacts,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contacts,Contacts,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Contacts,Contacts,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Crash Data,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Crash Data,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Crash Data,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Crash Data,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Other Diagnostic Data,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Other Diagnostic Data,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Other Diagnostic Data,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Other Diagnostic Data,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Other Diagnostic Data,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Performance Data,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Performance Data,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Performance Data,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Diagnostics,Performance Data,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Credit Info,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Other Financial Info,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Other Financial Info,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Other Financial Info,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Other Financial Info,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Other Financial Info,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Other Financial Info,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Payment Info,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Financial Info,Payment Info,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Health & Fitness,Fitness,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Health & Fitness,Fitness,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Health & Fitness,Health,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Health & Fitness,Health,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,Device ID,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,Device ID,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,Device ID,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,User ID,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Identifiers,User ID,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Coarse Location,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Coarse Location,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Coarse Location,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Coarse Location,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Coarse Location,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Coarse Location,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Precise Location,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Precise Location,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Precise Location,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Precise Location,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Precise Location,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Location,Precise Location,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Other Data,Other Data Types,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Other Data,Other Data Types,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Other Data,Other Data Types,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Other Data,Other Data Types,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Other Data,Other Data Types,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Other Data,Other Data Types,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Purchases,Purchase History,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Purchases,Purchase History,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Purchases,Purchase History,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Purchases,Purchase History,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Purchases,Purchase History,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Purchases,Purchase History,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Search History,Search History,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Search History,Search History,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Search History,Search History,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Search History,Search History,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Search History,Search History,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Search History,Search History,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Sensitive Info,Sensitive Info,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Sensitive Info,Sensitive Info,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Sensitive Info,Sensitive Info,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Advertising Data,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Advertising Data,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Advertising Data,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Advertising Data,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Advertising Data,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Advertising Data,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Other Usage Data,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Other Usage Data,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Other Usage Data,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Other Usage Data,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Other Usage Data,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Other Usage Data,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Product Interaction,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Product Interaction,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,Usage Data,Product Interaction,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Audio Data,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Customer Support,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Customer Support,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Customer Support,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Emails or Text Messages,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Gameplay Content,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Gameplay Content,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Gameplay Content,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Gameplay Content,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Gameplay Content,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Gameplay Content,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Other User Content,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Other User Content,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Other User Content,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Other User Content,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Other User Content,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Photos or Videos,Analytics,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Photos or Videos,Developer's Advertising or Marketing,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Photos or Videos,Other Purposes,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Photos or Videos,Product Personalization,scraped,2026-10-20T23:21:47Z
+APP-34,data_linked_to_you,User Content,Photos or Videos,Third-Party Advertising,scraped,2026-10-20T23:21:47Z
+APP-35,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-20T17:37:31Z
+APP-35,data_used_to_track_you,Identifiers,,,scraped,2026-10-20T17:37:31Z
+APP-36,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-20T17:38:26Z
+APP-36,data_not_linked_to_you,Diagnostics,Crash Data,Third-Party Advertising,scraped,2026-10-20T17:38:26Z
+APP-36,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-20T17:38:26Z
+APP-36,data_not_linked_to_you,Diagnostics,Performance Data,Third-Party Advertising,scraped,2026-10-20T17:38:26Z
+APP-36,data_not_linked_to_you,Other Data,Other Data Types,Analytics,scraped,2026-10-20T17:38:26Z
+APP-36,data_not_linked_to_you,Other Data,Other Data Types,Third-Party Advertising,scraped,2026-10-20T17:38:26Z
+APP-36,data_used_to_track_you,Diagnostics,,,scraped,2026-10-20T17:38:26Z
+APP-36,data_used_to_track_you,Other Data,,,scraped,2026-10-20T17:38:26Z
+APP-37,data_linked_to_you,Usage Data,Other Usage Data,App Functionality,scraped,2026-10-21T01:10:04Z
+APP-37,data_not_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-21T01:10:04Z
+APP-37,data_not_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-21T01:10:04Z
+APP-38,data_not_collected,,,,scraped,2026-10-20T17:41:24Z
+APP-39,data_linked_to_you,Contact Info,Email Address,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Contact Info,Email Address,Product Personalization,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Contact Info,Name,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Contact Info,Name,Product Personalization,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Diagnostics,Other Diagnostic Data,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,Device ID,Analytics,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,Device ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,Device ID,Product Personalization,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,User ID,Analytics,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,User ID,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,User ID,Developer's Advertising or Marketing,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Identifiers,User ID,Product Personalization,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Usage Data,Product Interaction,Analytics,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Usage Data,Product Interaction,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_linked_to_you,Usage Data,Product Interaction,Product Personalization,scraped,2026-10-21T01:11:10Z
+APP-39,data_not_linked_to_you,Diagnostics,Crash Data,Analytics,scraped,2026-10-21T01:11:10Z
+APP-39,data_not_linked_to_you,Diagnostics,Crash Data,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_not_linked_to_you,Diagnostics,Performance Data,Analytics,scraped,2026-10-21T01:11:10Z
+APP-39,data_not_linked_to_you,Diagnostics,Performance Data,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_not_linked_to_you,User Content,Audio Data,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_not_linked_to_you,User Content,Customer Support,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_not_linked_to_you,User Content,Photos or Videos,App Functionality,scraped,2026-10-21T01:11:10Z
+APP-39,data_used_to_track_you,Identifiers,,,scraped,2026-10-21T01:11:10Z
+APP-40,data_not_linked_to_you,Identifiers,Device ID,App Functionality,scraped,2026-10-20T17:43:24Z
+APP-40,data_not_linked_to_you,Search History,Search History,App Functionality,scraped,2026-10-20T17:43:24Z
+APP-40,data_not_linked_to_you,Search History,Search History,Product Personalization,scraped,2026-10-20T17:43:24Z
+APP-40,data_not_linked_to_you,Usage Data,Other Usage Data,Other Purposes,scraped,2026-10-20T17:43:24Z
+APP-40,data_not_linked_to_you,User Content,Other User Content,App Functionality,scraped,2026-10-20T17:43:24Z

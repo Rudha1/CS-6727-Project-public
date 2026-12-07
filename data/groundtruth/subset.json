@@ -1,0 +1,13 @@
+{
+  "attempt": 1,
+  "constraints_met": true,
+  "drawn_at": "2026-11-01T23:19:55Z",
+  "min_categories": 4,
+  "n": 10,
+  "pool": 40,
+  "pool_by_prediction": {
+    "direct": 11,
+    "not_direct": 29
+  },
+  "seed": 20261020
+}

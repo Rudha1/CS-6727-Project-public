@@ -1,0 +1,16 @@
+# Device sessions. Fixed 2026-10-20, before any session was run.
+# Rules: protocol/interaction_script.md.
+
+# A session over this many minutes is flagged in the pilot report.
+time_budget_minutes: 20
+
+# The first `n` ground-truth sessions are the pilot. If at least
+# `stop_if_unresolved` of them end Tier 3, the pilot report recommends stopping
+# to fix the rig before spending the rest of the sitting.
+pilot:
+  n: 5
+  stop_if_unresolved: 3
+
+# consent_before_first_ai_call is "unknown" when the consent keypress and the
+# first AI-bound flow are closer than this: the keypress is a human reaction.
+consent_margin_seconds: 3

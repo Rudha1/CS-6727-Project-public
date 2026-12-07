@@ -1,0 +1,15 @@
+{
+  "classified_between": [
+    "2026-10-20T23:16:06Z",
+    "2026-10-21T01:23:54Z"
+  ],
+  "effort": "medium",
+  "input_tokens": 1635824,
+  "max_tokens": 16000,
+  "model": "claude-sonnet-5-5",
+  "n_quote_failures": 0,
+  "n_records": 162,
+  "output_tokens": 104115,
+  "prompt_sha": "a03cc58955499605",
+  "prompt_version": 2
+}

@@ -1,0 +1,41 @@
+frame_id,primary_genre,llm_confirm_free,llm_confirm_english,llm_confirm_ai_feature,llm_confirm_ai_usable_unpaid,llm_confirm_on_device_claim,llm_confirm_include,llm_ai_centrality,human_confirm_free,human_confirm_english,human_confirm_ai_feature,human_confirm_ai_usable_unpaid,human_confirm_on_device_claim,human_confirm_include,human_ai_centrality
+FRAME-033,Productivity,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_feature
+FRAME-1034,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-106,Productivity,true,true,true,false,false,false,,true,true,true,false,false,false,
+FRAME-1137,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1198,Education,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1202,Lifestyle,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1440,Education,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_feature
+FRAME-1468,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1473,Utilities,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_first
+FRAME-149,Photo & Video,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_feature
+FRAME-1507,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1569,Utilities,true,true,true,true,true,true,ai_first,true,true,true,true,true,true,ai_first
+FRAME-1576,Productivity,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_first
+FRAME-1581,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1641,Education,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1664,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1704,Education,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_feature
+FRAME-1720,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1740,Photo & Video,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1792,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1824,Utilities,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1847,Photo & Video,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1892,Photo & Video,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1922,Photo & Video,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-1947,Health & Fitness,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_feature
+FRAME-2007,Photo & Video,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-2009,Education,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-2101,Education,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-2126,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-2300,Productivity,true,true,true,true,true,true,ai_first,true,true,true,true,true,true,ai_first
+FRAME-2303,Productivity,true,true,true,true,true,true,ai_first,true,true,true,true,true,false,
+FRAME-2316,Health & Fitness,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_first
+FRAME-244,Education,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_feature
+FRAME-367,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-899,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-920,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-921,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-935,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-946,Productivity,true,true,true,true,false,true,ai_first,true,true,true,true,false,true,ai_first
+FRAME-975,Productivity,true,true,true,true,false,true,ai_feature,true,true,true,true,false,true,ai_feature

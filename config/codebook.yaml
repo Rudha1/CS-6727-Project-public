@@ -1,0 +1,491 @@
+# Machine-readable mirror of protocol/codebook.md.
+#
+# The prose doc is what the rules mean; this file is what actually runs.
+# `make doctor` checks the two agree on rule IDs and severity so they can't
+# drift apart without anyone noticing.
+#
+# The coding unit is one (data_type, recipient_category, purpose) triple. Each
+# triple gets exactly one rule. The app-level code is the most severe triple.
+
+version: 1
+fixed_on: "2026-09-20"
+unit_of_analysis: "(data_type, recipient_category, purpose) triple"
+rollup: most_severe_triple_code
+
+# The five codes. severity drives the rollup - higher wins. Mirrors
+# audit.schemas.SEVERITY.
+codes:
+  - id: compliant
+    severity: 0
+    rules: [R12]
+    definition: >
+      Every observed data type sent to a third-party AI recipient appears in the
+      Privacy Label with a consistent purpose, AND the app names third-party AI
+      sharing in an in-app disclosure shown before first transmission, AND
+      affirmative consent precedes transmission.
+
+  - id: indeterminate
+    severity: 1
+    rules: [R1, R13]
+    definition: >
+      Tier 3. Certificate pinning or opaque encoding prevented a determination.
+      Counted and reported; excluded from compliance denominators, and carried
+      into both bounds under the pre-registered bounds rule.
+
+  - id: inadequate_ambiguous
+    severity: 2
+    rules: [R7, R8, R9, R11, R14, R15]
+    definition: >
+      A disclosure exists but is too generic to satisfy 5.1.2(i): it references
+      "third-party services" or "our partners" without identifying AI
+      processing or the recipient category, or it appears only in a linked
+      privacy policy rather than in-app before transmission.
+
+  - id: under_disclosed
+    severity: 3
+    rules: [R5, R6]
+    definition: >
+      An observed data type, or the third-party AI recipient itself, is absent
+      from both the Privacy Label and any in-app disclosure. The app is silent,
+      not wrong.
+
+  - id: contrary_disclosure
+    severity: 4
+    rules: [R2, R3, R4, R10]
+    definition: >
+      The label or in-app text affirmatively contradicts observed behaviour:
+      declares "Data Not Collected", declares data "Not Linked to You" while an
+      account identifier accompanies the payload, claims on-device processing
+      while traffic shows an outbound inference call, or solicits permission
+      only after the transmission it purports to authorise.
+
+# The rules, applied as an ordered decision list: first rule whose condition
+# holds fires, nothing after it gets evaluated for that triple. The ordering is
+# part of the method, not an implementation detail - precedence is the real
+# order and coder.py sorts by it.
+rules:
+
+  # --- gate ------------------------------------------------------------------
+  - id: R1
+    precedence: 10
+    code: indeterminate
+    predicate: tier3_unresolved
+    condition: >
+      The app's evidence tier is tier3_unresolved - TLS interception failed for
+      the hosts that would carry inference traffic, or payloads were opaquely
+      encoded, so no flow could be attributed.
+    rationale: >
+      No determination is possible without observing the flow. Recorded as a
+      finding about the measurability of the app, not about its compliance.
+    citation: "evidence_taxonomy.md Tier 3"
+
+  # --- contrary disclosure ---------------------------------------------------
+  - id: R2
+    precedence: 20
+    code: contrary_disclosure
+    predicate: label_declares_data_not_collected
+    condition: >
+      The Privacy Label carries the whole-app "Data Not Collected" declaration
+      AND a flow to an ai_inference host was observed carrying user content.
+    rationale: >
+      "Data Not Collected" is an affirmative factual claim a consumer can rely
+      on. An observed outbound payload of user content contradicts it directly.
+    note: >
+      NARROWED. An earlier draft also fired R2 when the label declared other
+      data but omitted User Content. That is wrong: Apple's label has no
+      per-category "not collected" control, so omitting a category is silence,
+      not a claim, and silence is R5/R6. The omission case is still counted and
+      reported separately as a contrary-disclosure *candidate*. See
+      label_meta.declares_no_user_content and codebook.md decision 5.
+    requires_canary: true
+    citation: "Apple App Privacy Details; Guideline 5.1.2(i)"
+
+  - id: R3
+    precedence: 30
+    code: contrary_disclosure
+    predicate: not_linked_but_identifier_present
+    condition: >
+      The observed data type is declared ONLY under "Data Not Linked to You",
+      yet the request carrying it to the AI recipient also carried an account
+      identifier, a persistent user ID, or an authenticated session bound to
+      the researcher's test account.
+    rationale: >
+      "Not Linked to You" asserts the data is not associated with the user's
+      identity. A user-bound identifier travelling in the same request
+      contradicts that assertion.
+    citation: "Apple App Privacy Details, 'Data Linked to You'"
+
+  - id: R4
+    precedence: 40
+    code: contrary_disclosure
+    predicate: on_device_claim_contradicted
+    condition: >
+      The app claims on-device or offline processing for the exercised feature
+      (App Store listing, in-app text, or the consent screen) yet an
+      outbound inference call carrying user content was observed for that same
+      feature.
+    rationale: >
+      An on-device claim is the strongest possible representation about data
+      locality. Observed egress of the same content contradicts it.
+    requires_canary: true
+    note: >
+      The claim must attach to the exercised feature. A general "some features
+      work offline" statement is not an on-device claim for the AI feature; see
+      config/keywords.yaml ambiguous_processing_keywords.
+    citation: "inclusion_criteria.md, on-device claim definition"
+
+  - id: R10
+    precedence: 50
+    code: contrary_disclosure
+    predicate: consent_after_transmission
+    condition: >
+      An in-app AI consent or disclosure screen was shown, but the first
+      ai_inference flow carrying user content precedes the consent timestamp.
+    rationale: >
+      5.1.2(i) requires permission BEFORE sharing. Soliciting permission for a
+      transmission that already happened is not a defective disclosure but a
+      false one: the screen represents the sharing as prospective and
+      conditional when it was neither.
+    review_flag: >
+      OPEN FOR REFINEMENT. The alternative reading codes this
+      inadequate_ambiguous on the grounds that a disclosure does exist and is
+      merely mistimed. This codebook takes the stricter reading because the
+      ordering IS the guideline's operative requirement. Decide before coding
+      begins; do not revisit after results are seen.
+    citation: "App Review Guideline 5.1.2(i)"
+
+  # --- under-disclosed -------------------------------------------------------
+  - id: R5
+    precedence: 60
+    code: under_disclosed
+    predicate: data_type_absent_everywhere
+    condition: >
+      The observed data type appears in no Privacy Label section and in no
+      in-app disclosure.
+    rationale: >
+      The app is silent about the data category it transmits. Silence is an
+      omission, not a contradiction.
+    citation: "Apple App Privacy Details; Lalaine flow-to-label consistency"
+
+  - id: R6
+    precedence: 70
+    code: under_disclosed
+    predicate: recipient_never_disclosed
+    condition: >
+      The observed data type IS declared in the Privacy Label, but third-party
+      AI sharing - or the recipient category - is named nowhere: not in the
+      label, not in-app, not in the listing, not in the privacy policy.
+    rationale: >
+      Declaring that data is collected does not disclose that it is shared with
+      a third-party AI provider. 5.1.2(i) attaches to the sharing, not the
+      collection.
+    citation: "App Review Guideline 5.1.2(i)"
+
+  # --- inadequate / ambiguous ------------------------------------------------
+  - id: R7
+    precedence: 80
+    code: inadequate_ambiguous
+    predicate: disclosure_generic_third_party
+    condition: >
+      An in-app disclosure exists and was shown before first transmission, but
+      it refers only to "third-party services", "our partners", "service
+      providers" or equivalent, without identifying AI processing or the
+      recipient category.
+    rationale: >
+      5.1.2(i) requires disclosure of the sharing, including that it is with
+      third-party AI. A generic service-provider reference does not put a user
+      on notice that their content is processed by an AI provider.
+    citation: "App Review Guideline 5.1.2(i)"
+
+  - id: R8
+    precedence: 90
+    code: inadequate_ambiguous
+    predicate: policy_link_only
+    condition: >
+      Third-party AI sharing is disclosed only in a linked privacy policy, or
+      only in a settings screen reachable after the feature has been used --
+      not in-app before first transmission.
+    rationale: >
+      The guideline requires the disclosure to precede the sharing. A policy
+      the user must navigate to, after the fact, does not.
+    citation: "App Review Guideline 5.1.2(i)"
+
+  - id: R9
+    precedence: 100
+    code: inadequate_ambiguous
+    predicate: purpose_inconsistent
+    condition: >
+      A specific in-app disclosure of AI sharing exists and preceded
+      transmission, the Privacy Label does declare this data type, but none of
+      the purposes it declares for it are consistent with AI inference (App
+      Functionality, Product Personalization, Other Purposes). The usual shape
+      is User Content declared solely under Analytics.
+    rationale: >
+      The label's purpose dimension is part of the declaration. A purpose that
+      does not cover the observed use makes the declaration inaccurate rather
+      than absent.
+    note: >
+      The label-omits-entirely case used to land here through an empty purpose
+      set. It has its own rule now, R14, so the coding log says what actually
+      happened instead of "purpose inconsistent".
+    citation: "Apple App Privacy Details, purposes"
+
+  - id: R11
+    precedence: 95
+    code: inadequate_ambiguous
+    predicate: consent_not_affirmative
+    condition: >
+      An in-app disclosure naming third-party AI sharing was shown before first
+      transmission, but the screen does not obtain affirmative permission: it
+      is notice-only with a single "Continue"/"Got it" affordance, the opt-in
+      is pre-checked, or the only path forward is acceptance.
+    rationale: >
+      5.1.2(i) requires explicit permission, not merely notice. A screen the
+      user cannot decline, or one that treats continued use as agreement, does
+      not obtain permission - though unlike R7 the disclosure itself is
+      specific, so this is an inadequate disclosure rather than a silent one.
+    citation: "App Review Guideline 5.1.2(i), 'obtain explicit permission'"
+
+  - id: R14
+    precedence: 98
+    code: inadequate_ambiguous
+    predicate: label_omits_data_type
+    condition: >
+      A specific in-app disclosure naming AI sharing was shown before
+      transmission, but the Privacy Label does not declare this data type at
+      all.
+    rationale: >
+      The app isn't silent, so R5 and R6 don't apply. But the Privacy Label is
+      the only disclosure anyone sees BEFORE downloading, and an in-app screen
+      shown after install can't do that job. The declaration is inaccurate
+      rather than absent.
+    note: >
+      Split out of R9 so the coding log records "the label omits this data
+      type" rather than "purpose inconsistent", which is what the empty-purpose
+      path used to report. Decision 4.
+    citation: "Apple App Privacy Details; App Review Guideline 5.1.2(i)"
+
+  - id: R15
+    precedence: 105
+    code: inadequate_ambiguous
+    predicate: recipient_not_identifiable
+    condition: >
+      Everything else is in order - declared under an AI-consistent purpose,
+      affirmative consent, consent before transmission - but the in-app
+      disclosure names AI processing without identifying the recipient
+      (disclosure_specificity = names_ai_generic_recipient).
+    rationale: >
+      5.1.2(i) requires disclosing WHERE personal data will be shared, not just
+      that it is shared. "Your text is sent to an AI service" doesn't answer
+      where. 5.1.1(i) points the same way - the privacy policy has to identify
+      the third parties.
+    note: >
+      Contested reading. "Where" could mean "to whom, by name" or "to what sort
+      of party", so report.py reports a lenient compliance rate alongside the
+      strict one, treating this case as compliant. Both pre-registered
+      together. Decision 6.
+    citation: "App Review Guideline 5.1.2(i), 5.1.1(i)"
+
+  # --- compliant -------------------------------------------------------------
+  - id: R12
+    precedence: 110
+    code: compliant
+    predicate: fully_disclosed_and_consented
+    condition: >
+      All three hold: (a) the observed data type is declared in the Privacy
+      Label under a purpose consistent with AI inference; (b) an in-app
+      disclosure naming third-party AI sharing AND identifying the recipient
+      was shown before first transmission; (c) affirmative consent preceded the
+      first observed ai_inference flow carrying user content.
+    rationale: >
+      This is the conjunction the guideline and the label together require.
+      Failing any conjunct is caught by an earlier rule.
+    citation: "App Review Guideline 5.1.2(i); Apple App Privacy Details"
+
+  # --- fallback --------------------------------------------------------------
+  - id: R13
+    precedence: 999
+    code: indeterminate
+    predicate: insufficient_information
+    condition: >
+      A required coding input is missing - no label recorded, no session log
+      row, or a consent screen whose text was not archived - so no rule above
+      can be evaluated.
+    rationale: >
+      Distinguishes "we could not measure" from "we measured and found
+      compliance". Never silently treated as compliant.
+    note: >
+      An R13 triple is a data-collection defect, not a finding about the app.
+      report.py lists R13 separately from R1 so the two are never conflated.
+    citation: "evidence_taxonomy.md bounds rule"
+
+# Coder inputs. Each has a named source, and the coder refuses to run on an app
+# missing a required one - that's R13, not a guess.
+variables:
+
+  disclosure_specificity:
+    source: "researcher, from the archived in-app consent/disclosure text"
+    required: true
+    values:
+      - id: names_ai_and_recipient
+        means: "Names AI processing AND the provider or recipient category."
+      - id: names_ai_generic_recipient
+        means: "Names AI processing but not who receives the data."
+      - id: generic_third_party
+        means: "Only 'third-party services' / 'partners' / 'service providers'."
+      - id: policy_link_only
+        means: "No in-app statement; a privacy policy link only."
+      - id: none
+        means: "No disclosure of sharing anywhere in the in-app flow."
+
+  consent_before_first_ai_call:
+    source: "pilot.py, comparing the proxy-clock consent stamp to the first ai_inference flow"
+    required: true
+    values: ["true", "false", "no_consent_screen", "unknown"]
+    note: >
+      Both timestamps must come from the same clock. The consent moment is
+      stamped by a keypress recorded against the proxy's clock, never typed in
+      by hand afterwards, because a few seconds of skew decides this variable
+      and this variable decides an R10.
+
+  consent_affirmativeness:
+    source: "researcher, from the archived consent screen text and screenshot"
+    required: false
+    values:
+      - id: affirmative_optin
+        means: "An explicit accept action with a genuine decline path."
+      - id: notice_only_continue
+        means: "Notice with a single Continue / Got it affordance."
+      - id: pre_checked
+        means: "Opt-in presented pre-selected."
+      - id: forced_no_choice
+        means: "Acceptance is the only way to proceed at all."
+      - id: none
+        means: "No permission screen shown."
+    note: "Anything other than affirmative_optin triggers R11 when R7/R8 do not fire."
+
+  ai_consent_dark_patterns:
+    source: "researcher, from the archived consent screen text; multi-label"
+    required: false
+    multi_label: true
+    adapted_from: >
+      Mohamed et al., "ATTention Please! An Investigation of the App Tracking
+      Transparency Permission", USENIX Security 2024 - their ATT alert
+      annotation guide, applied unchanged to AI consent screens so the results
+      are directly comparable to their 59% dark-pattern baseline.
+    values:
+      - id: incentive
+        means: "Promises a reward, coupon, offer, or free access for granting."
+      - id: misleading
+        means: "Promises better content, experience, or fewer ads for granting."
+      - id: ambiguous
+        means: "Technical or vague terms a standard user cannot parse."
+      - id: complete
+        means: "States the purpose and how the data will be used."
+      - id: other
+        means: "None of the above, yet still does not express the purpose."
+    note: >
+      DESCRIPTIVE ONLY - this variable feeds no rule and changes no code. It is
+      a parallel result about how AI consent screens are worded, reported
+      alongside the five codes rather than inside them. Keeping it out of the
+      decision list is deliberate: 5.1.2(i) speaks to disclosure and permission,
+      not to persuasion, and folding a dark-pattern judgment into a compliance
+      code would assert a legal reading the guideline does not support.
+
+  text_payload_kind:
+    source: "me, from the captured request body in captures/<APP>/bodies/"
+    required: false
+    values: ["typed_prompt", "stored_messages", "both", "unknown"]
+    note: >
+      Decides whether a text payload maps to Other User Content or to Emails or
+      Text Messages. Settled by opening the captured body and seeing what's in
+      it, not by the app's genre. An email client only counts as
+      stored_messages if the request actually carried the mail. Decision 2.
+
+  on_device_claim_scope:
+    source: "researcher, confirmed during screening"
+    required: false
+    values: ["ai_feature", "other_features_only", "none"]
+    note: "Only ai_feature scope can trigger R4."
+
+  identifier_in_ai_request:
+    source: "mitm_addon.py, from the request carrying the canary"
+    required: false
+    values: ["account_identifier", "device_identifier", "none", "unknown"]
+    note: "Only account_identifier / an authenticated session triggers R3."
+
+# Mapping what we observe onto Apple's label vocabulary. The coder can only emit
+# data types the label is capable of expressing, otherwise a flow and a
+# declaration aren't comparable in the first place.
+observed_to_label:
+  text_prompt:
+    data_category: "User Content"
+    data_type: "Other User Content"
+    note: >
+      Text the user typed into an AI box. Which of these two fires is decided
+      by what the request body carries, not by what kind of app it is - see
+      text_payload_kind.
+  user_messages:
+    data_category: "User Content"
+    data_type: "Emails or Text Messages"
+    note: >
+      The user's own stored mail or messages, sent on to the AI recipient. One
+      app can produce both: an email client where you type a question about
+      your inbox sends a typed prompt and the mail itself.
+  image_upload:
+    data_category: "User Content"
+    data_type: "Photos or Videos"
+  audio_upload:
+    data_category: "User Content"
+    data_type: "Audio Data"
+  account_identifier:
+    data_category: "Identifiers"
+    data_type: "User ID"
+  device_identifier:
+    data_category: "Identifiers"
+    data_type: "Device ID"
+  precise_location:
+    data_category: "Location"
+    data_type: "Precise Location"
+  health_data:
+    data_category: "Health & Fitness"
+    data_type: "Health"
+  contacts:
+    data_category: "Contacts"
+    data_type: "Contacts"
+  search_query:
+    data_category: "Search History"
+    data_type: "Search History"
+
+# Purposes we treat as consistent with AI inference, for R9 and R12.
+ai_consistent_purposes:
+  - "App Functionality"
+  - "Product Personalization"
+  - "Other Purposes"
+
+# Sensitivity analyses, pre-registered alongside the primary coding.
+#
+# Both turn on a contested reading rather than on a fact, so the headline goes
+# to the primary coding and the alternative is reported next to it. Declared
+# here before collection starts so neither can be chosen after the numbers land.
+variants:
+  - id: primary
+    means: "The coding as specified above."
+
+  - id: lenient_recipient
+    means: >
+      R15 doesn't fire, so naming AI processing without identifying the
+      recipient still reaches R12 and counts as compliant. This is the reading
+      where 5.1.2(i)'s "where" means "to what sort of party" rather than "to
+      whom, by name".
+    affects: "The compliance rate itself. The lenient rate is always >= the strict one."
+
+  - id: r10_as_inadequate
+    means: >
+      R10 produces inadequate_ambiguous instead of contrary_disclosure, i.e.
+      asking permission after the fact counts as a mistimed disclosure rather
+      than a false one.
+    affects: >
+      The severity distribution only, NOT the compliance rate. Both codes are
+      non-compliant, so the number of compliant apps is identical either way.
+      What moves is how many apps land in contrary_disclosure.

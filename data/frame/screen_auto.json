@@ -1,0 +1,38 @@
+{
+  "classified_between": [
+    "2026-10-20T21:43:54Z",
+    "2026-10-21T01:20:47Z"
+  ],
+  "criteria_sections": [
+    "## 2.",
+    "## 3.",
+    "### 4.3",
+    "### 5.1",
+    "### 5.2"
+  ],
+  "criteria_sha": "7d579a2f5ec2e33e",
+  "decision_source": {
+    "draft+human": 117,
+    "human": 8,
+    "llm": 62,
+    "prefilter+llm": 5,
+    "routed": 17
+  },
+  "effort": "medium",
+  "input_tokens": 1839765,
+  "llm_exclude": 5,
+  "llm_include": 62,
+  "max_tokens": 8000,
+  "model": "claude-haiku-5-5",
+  "n_classified": 185,
+  "n_quote_failures": 2,
+  "n_subsample": 209,
+  "output_tokens": 411509,
+  "prefilter_tier": {
+    "ambiguous": 177,
+    "auto_exclude": 0,
+    "auto_include": 32
+  },
+  "prompt_sha": "a03cc58955499605",
+  "prompt_version": 2
+}

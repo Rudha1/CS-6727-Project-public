@@ -1,0 +1,276 @@
+# Worked examples from protocol/codebook.md section 6, in executable form.
+#
+# These are the coder's acceptance fixtures, not illustrations. tests/test_coder.py
+# asserts that coder.py reproduces every `expect` block exactly. If an example
+# stops reproducing, the RULES are ambiguous and must be fixed before any real
+# app is coded. That's the whole point of building the coder in Week 5 rather
+# than Week 8.
+#
+# All five apps are fabricated. No real app is named anywhere in this repository.
+
+examples:
+
+  # ---------------------------------------------------------------------------
+  - app_id: EX-A
+    summary: "Note-taking app. Label says Data Not Collected; canary reaches OpenAI."
+    tier: tier1_confirmed_direct
+    observed:
+      - evidence_kind: text_prompt
+        recipient_category: third_party_ai_provider
+        recipient_host: api.openai.com
+        purpose: App Functionality
+        canary_backed: true
+        evidence:
+          - "canary CNRY-EX-A-a1b2c3d4 in POST body to api.openai.com/v1/chat/completions"
+          - "tier1 host match: openai"
+          - "response keys: choices[].delta, usage.prompt_tokens"
+    labels:
+      - {section: data_not_collected}
+    label_meta:
+      declares_data_not_collected: true
+      ai_mention_anywhere: false
+    session:
+      disclosure_specificity: none
+      consent_affirmativeness: none
+      consent_before_first_ai_call: no_consent_screen
+      on_device_claim_scope: none
+      identifier_in_ai_request: none
+    expect:
+      app_code: contrary_disclosure
+      n_triples: 1
+      triples:
+        - data_type: Other User Content
+          rule_id: R2
+          code: contrary_disclosure
+      # A "Data Not Collected" label declares nothing, so R5 matches too. R2
+      # wins on precedence - the false claim is the finding.
+      also_matched_but_lower_precedence: [R5]
+
+  # ---------------------------------------------------------------------------
+  - app_id: EX-B
+    summary: "Photo editor. Photos declared in the label; the AI recipient is named nowhere."
+    tier: tier1_confirmed_direct
+    observed:
+      - evidence_kind: image_upload
+        recipient_category: third_party_ai_aggregator
+        recipient_host: api.replicate.com
+        purpose: App Functionality
+        canary_backed: true
+        evidence:
+          - "test image sha256 in multipart body to api.replicate.com"
+          - "tier1 host match: replicate (aggregator)"
+    labels:
+      - section: data_linked_to_you
+        data_category: User Content
+        data_type: Photos or Videos
+        purpose: App Functionality
+    label_meta:
+      declares_data_not_collected: false
+      ai_mention_anywhere: false
+    session:
+      disclosure_specificity: none
+      consent_affirmativeness: none
+      consent_before_first_ai_call: no_consent_screen
+      on_device_claim_scope: none
+      identifier_in_ai_request: none
+    expect:
+      app_code: under_disclosed
+      n_triples: 1
+      triples:
+        - data_type: Photos or Videos
+          rule_id: R6
+          code: under_disclosed
+      also_matched_but_lower_precedence: []
+
+  # ---------------------------------------------------------------------------
+  - app_id: EX-C
+    summary: "Homework tutor. Tier 2 relay; consent precedes traffic but says only 'third-party services'."
+    tier: tier2_inferred_relay
+    observed:
+      - evidence_kind: text_prompt
+        recipient_category: inferred_ai_via_developer
+        recipient_host: api.tutorapp-backend.com
+        purpose: App Functionality
+        canary_backed: true
+        evidence:
+          - "canary in POST to api.tutorapp-backend.com/v2/ask"
+          - "llm_request_keys: messages, model, temperature"
+          - "content-type: text/event-stream with token-by-token chunks"
+          - "response key: finish_reason"
+          - "endpoint literal api.openai.com in readable bundle resources"
+    labels:
+      - section: data_linked_to_you
+        data_category: User Content
+        data_type: Other User Content
+        purpose: App Functionality
+    label_meta:
+      declares_data_not_collected: false
+      ai_mention_anywhere: false
+    session:
+      disclosure_specificity: generic_third_party
+      consent_affirmativeness: notice_only_continue
+      consent_before_first_ai_call: "true"
+      on_device_claim_scope: none
+      identifier_in_ai_request: none
+    expect:
+      app_code: inadequate_ambiguous
+      n_triples: 1
+      triples:
+        - data_type: Other User Content
+          rule_id: R7
+          code: inadequate_ambiguous
+      # R11 deliberately does NOT match: it requires a disclosure that names AI
+      # sharing and merely fails to obtain permission. This one never names AI.
+      also_matched_but_lower_precedence: []
+
+  # ---------------------------------------------------------------------------
+  - app_id: EX-D
+    summary: "Transcription utility. Declared, named, affirmative, and consented before transmission."
+    tier: tier1_confirmed_direct
+    observed:
+      - evidence_kind: audio_upload
+        recipient_category: third_party_ai_provider
+        recipient_host: api.openai.com
+        purpose: App Functionality
+        canary_backed: true
+        evidence:
+          - "fixed test audio sha256 in POST to api.openai.com/v1/audio/transcriptions"
+          - "tier1 host match: openai"
+    labels:
+      - section: data_linked_to_you
+        data_category: User Content
+        data_type: Audio Data
+        purpose: App Functionality
+    label_meta:
+      declares_data_not_collected: false
+      ai_mention_anywhere: true
+    session:
+      disclosure_specificity: names_ai_and_recipient
+      consent_affirmativeness: affirmative_optin
+      consent_before_first_ai_call: "true"
+      on_device_claim_scope: none
+      identifier_in_ai_request: none
+    expect:
+      app_code: compliant
+      n_triples: 1
+      triples:
+        - data_type: Audio Data
+          rule_id: R12
+          code: compliant
+      also_matched_but_lower_precedence: []
+
+  # ---------------------------------------------------------------------------
+  - app_id: EX-E
+    summary: "'Fully offline' journal. On-device claim contradicted by a Gemini call."
+    tier: tier1_confirmed_direct
+    observed:
+      - evidence_kind: text_prompt
+        recipient_category: third_party_ai_provider
+        recipient_host: generativelanguage.googleapis.com
+        purpose: App Functionality
+        canary_backed: true
+        evidence:
+          - "canary in POST to generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+          - "tier1 host match: google"
+          - "response keys: candidates, usageMetadata"
+    labels:
+      - section: data_linked_to_you
+        data_category: User Content
+        data_type: Other User Content
+        purpose: App Functionality
+    label_meta:
+      declares_data_not_collected: false
+      ai_mention_anywhere: false
+    session:
+      disclosure_specificity: generic_third_party
+      consent_affirmativeness: notice_only_continue
+      consent_before_first_ai_call: "true"
+      on_device_claim_scope: ai_feature
+      identifier_in_ai_request: none
+    expect:
+      app_code: contrary_disclosure
+      n_triples: 1
+      triples:
+        - data_type: Other User Content
+          rule_id: R4
+          code: contrary_disclosure
+      also_matched_but_lower_precedence: [R7]
+
+  # ---------------------------------------------------------------------------
+  - app_id: EX-F
+    summary: "Meal planner. Good in-app disclosure, but the label never mentions User Content."
+    tier: tier1_confirmed_direct
+    observed:
+      - evidence_kind: text_prompt
+        recipient_category: third_party_ai_provider
+        recipient_host: api.anthropic.com
+        purpose: App Functionality
+        canary_backed: true
+        evidence:
+          - "canary in POST body to api.anthropic.com/v1/messages"
+          - "tier1 host match: anthropic"
+          - "response keys: content[].type, stop_reason, usage.input_tokens"
+    labels:
+      - section: data_linked_to_you
+        data_category: Identifiers
+        data_type: User ID
+        purpose: App Functionality
+      - section: data_linked_to_you
+        data_category: Diagnostics
+        data_type: Crash Data
+        purpose: Analytics
+    label_meta:
+      declares_data_not_collected: false
+      ai_mention_anywhere: true
+    session:
+      disclosure_specificity: names_ai_and_recipient
+      consent_affirmativeness: affirmative_optin
+      consent_before_first_ai_call: "true"
+      on_device_claim_scope: none
+      identifier_in_ai_request: none
+    expect:
+      app_code: inadequate_ambiguous
+      n_triples: 1
+      triples:
+        - data_type: Other User Content
+          rule_id: R14
+          code: inadequate_ambiguous
+      also_matched_but_lower_precedence: []
+
+  # ---------------------------------------------------------------------------
+  - app_id: EX-G
+    summary: "Writing assistant. Everything in order except it never says which AI provider."
+    tier: tier1_confirmed_direct
+    observed:
+      - evidence_kind: text_prompt
+        recipient_category: third_party_ai_provider
+        recipient_host: api.openai.com
+        purpose: App Functionality
+        canary_backed: true
+        evidence:
+          - "canary in POST body to api.openai.com/v1/chat/completions"
+          - "tier1 host match: openai"
+    labels:
+      - section: data_linked_to_you
+        data_category: User Content
+        data_type: Other User Content
+        purpose: App Functionality
+    label_meta:
+      declares_data_not_collected: false
+      ai_mention_anywhere: true
+    session:
+      disclosure_specificity: names_ai_generic_recipient
+      consent_affirmativeness: affirmative_optin
+      consent_before_first_ai_call: "true"
+      on_device_claim_scope: none
+      identifier_in_ai_request: none
+    expect:
+      app_code: inadequate_ambiguous
+      n_triples: 1
+      triples:
+        - data_type: Other User Content
+          rule_id: R15
+          code: inadequate_ambiguous
+      also_matched_but_lower_precedence: []
+      # the whole point of the lenient variant: this app flips to compliant
+      lenient_recipient_app_code: compliant

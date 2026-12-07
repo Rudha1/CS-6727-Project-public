@@ -1,0 +1,7 @@
+# The capture venv (.venv-mitm). Kept apart from requirements.txt because
+# mitmproxy's h11 pin conflicts with the anthropic SDK's; see requirements.txt.
+#
+# 11.0.2 is the last mitmproxy release supporting Python 3.11. The addon needs
+# PyYAML for config/fingerprints.yaml and nothing else outside the stdlib.
+mitmproxy==11.0.2
+PyYAML>=6.0,<7

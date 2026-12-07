@@ -1,0 +1,41 @@
+app_id,frame_id,primary_genre,dev_scale,processing_claim,stratum,content_advisory_rating,coppa_candidate,ai_centrality,ai_centrality_justification,draw_order
+APP-01,FRAME-1184,Education,large,cloud_or_unstated,Education|large|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,1
+APP-02,FRAME-1291,Education,small,cloud_or_unstated,Education|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,2
+APP-03,FRAME-1704,Education,small,cloud_or_unstated,Education|small|cloud_or_unstated,4+,true,ai_feature,screening (draft+human); quote in private record,3
+APP-04,FRAME-2074,Education,small,cloud_or_unstated,Education|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,4
+APP-05,FRAME-2098,Education,small,cloud_or_unstated,Education|small|cloud_or_unstated,4+,true,ai_feature,screening (llm); quote in private record,5
+APP-06,FRAME-2234,Education,small,cloud_or_unstated,Education|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,6
+APP-07,FRAME-2041,Health & Fitness,small,cloud_or_unstated,Health & Fitness|small|cloud_or_unstated,4+,true,ai_feature,screening (draft+human); quote in private record,7
+APP-08,FRAME-307,Health & Fitness,large,cloud_or_unstated,Health & Fitness|large|cloud_or_unstated,12+,false,ai_feature,screening (draft+human); quote in private record,8
+APP-09,FRAME-818,Health & Fitness,small,cloud_or_unstated,Health & Fitness|small|cloud_or_unstated,12+,false,ai_feature,screening (llm); quote in private record,9
+APP-10,FRAME-1202,Lifestyle,small,cloud_or_unstated,Lifestyle|small|cloud_or_unstated,17+,false,ai_first,screening (draft+human); quote in private record,10
+APP-11,FRAME-1535,Lifestyle,small,cloud_or_unstated,Lifestyle|small|cloud_or_unstated,17+,false,ai_feature,screening (draft+human); quote in private record,11
+APP-12,FRAME-1180,Photo & Video,small,cloud_or_unstated,Photo & Video|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,12
+APP-13,FRAME-149,Photo & Video,large,cloud_or_unstated,Photo & Video|large|cloud_or_unstated,12+,false,ai_feature,screening (draft+human); quote in private record,13
+APP-14,FRAME-1903,Photo & Video,small,cloud_or_unstated,Photo & Video|small|cloud_or_unstated,12+,false,ai_first,screening (draft+human); quote in private record,14
+APP-15,FRAME-1922,Photo & Video,small,cloud_or_unstated,Photo & Video|small|cloud_or_unstated,17+,false,ai_first,screening (draft+human); quote in private record,15
+APP-16,FRAME-255,Photo & Video,large,cloud_or_unstated,Photo & Video|large|cloud_or_unstated,4+,true,ai_feature,screening (draft+human); quote in private record,16
+APP-17,FRAME-636,Photo & Video,large,cloud_or_unstated,Photo & Video|large|cloud_or_unstated,12+,false,ai_feature,screening (llm); quote in private record,17
+APP-18,FRAME-033,Productivity,large,cloud_or_unstated,Productivity|large|cloud_or_unstated,17+,false,ai_feature,screening (draft+human); quote in private record,18
+APP-19,FRAME-1052,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,19
+APP-20,FRAME-1067,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,20
+APP-21,FRAME-1096,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,17+,false,ai_first,screening (llm); quote in private record,21
+APP-22,FRAME-1126,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,22
+APP-23,FRAME-1199,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,12+,false,ai_first,screening (llm); quote in private record,23
+APP-24,FRAME-120,Productivity,large,cloud_or_unstated,Productivity|large|cloud_or_unstated,12+,false,ai_first,screening (llm); quote in private record,24
+APP-25,FRAME-1297,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_feature,screening (llm); quote in private record,25
+APP-26,FRAME-1428,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,26
+APP-27,FRAME-1718,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,27
+APP-28,FRAME-1749,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,28
+APP-29,FRAME-1849,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,29
+APP-30,FRAME-2137,Productivity,small,on_device,Productivity|small|on_device,17+,false,ai_first,screening (draft+human); quote in private record,30
+APP-31,FRAME-2224,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,17+,false,ai_first,screening (llm); quote in private record,31
+APP-32,FRAME-921,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,12+,false,ai_first,screening (draft+human); quote in private record,32
+APP-33,FRAME-975,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,12+,false,ai_feature,screening (draft+human); quote in private record,33
+APP-34,FRAME-2194,Social Networking,small,cloud_or_unstated,Social Networking|small|cloud_or_unstated,12+,false,ai_feature,screening (draft+human); quote in private record,34
+APP-35,FRAME-1256,Utilities,small,cloud_or_unstated,Utilities|small|cloud_or_unstated,17+,false,ai_first,screening (llm); quote in private record,35
+APP-36,FRAME-1473,Utilities,small,cloud_or_unstated,Utilities|small|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,36
+APP-37,FRAME-1687,Utilities,small,cloud_or_unstated,Utilities|small|cloud_or_unstated,4+,true,ai_feature,screening (llm); quote in private record,37
+APP-38,FRAME-2259,Utilities,small,on_device,Utilities|small|on_device,17+,false,ai_first,screening (draft+human); quote in private record,38
+APP-39,FRAME-477,Utilities,large,cloud_or_unstated,Utilities|large|cloud_or_unstated,12+,false,ai_feature,screening (draft+human); quote in private record,39
+APP-40,FRAME-937,Utilities,small,cloud_or_unstated,Utilities|small|cloud_or_unstated,17+,false,ai_first,screening (draft+human); quote in private record,40

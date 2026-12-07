@@ -1,0 +1,625 @@
+# Endpoint buckets - the ATT boundary.
+#
+# Every host we see lands in exactly one:
+#
+#   ai_inference           a third-party AI provider's own inference endpoint
+#   ad_attribution_broker  attribution / ad network / analytics
+#   first_party_infra      everything else, i.e. the Tier 2 relay candidates
+#
+# Only ai_inference flows get judged against the Privacy Label and 5.1.2(i). ATT
+# only matters for apps that also hit ad_attribution_broker hosts, since by
+# Apple's own definition sending a prompt to an AI provider is a service-provider
+# relationship, not tracking.
+#
+# verified: true means I checked the host on verified_on and the evidence is in
+# the entry. verified: false means it's carried on prior knowledge and hasn't
+# been confirmed - `make fingerprints-check` lists those, and any Tier 1
+# attribution resting on one is provisional.
+
+version: 1
+verified_on: "2026-09-20"
+
+matching:
+  # Longest matching suffix wins, so `staging-firebasevertexai.sandbox.googleapis.com`
+  # cannot be captured by a shorter `googleapis.com` pattern.
+  strategy: longest_suffix_wins
+  case_sensitive: false
+  # A leading "*." matches the domain itself and any subdomain.
+  wildcard_prefix: "*."
+
+# -----------------------------------------------------------------------------
+# ai_inference
+# -----------------------------------------------------------------------------
+# `aggregator: true` marks a host that fronts models from many providers. An
+# aggregator satisfies Tier 1 as to *a* third-party AI recipient, but the
+# underlying model provider is unknowable from the flow — which matters for the
+# provider-distribution result, and means the user cannot learn the eventual
+# recipient either.
+ai_inference:
+
+  - host: "api.openai.com"
+    provider: openai
+    aggregator: false
+    verified: true
+    evidence: "GET /v1/models -> HTTP 401 (auth required) on 2026-09-20"
+
+  - host: "*.openai.azure.com"
+    provider: azure_openai
+    aggregator: false
+    verified: false
+    note: >
+      Per-resource subdomain (<resource>.openai.azure.com); there is no single
+      host to probe. Pattern taken from Azure OpenAI's documented endpoint form.
+
+  - host: "api.anthropic.com"
+    provider: anthropic
+    aggregator: false
+    verified: true
+    evidence: "GET /v1/messages -> HTTP 405 (method not allowed; endpoint exists) on 2026-09-20"
+
+  - host: "generativelanguage.googleapis.com"
+    provider: google_gemini
+    aggregator: false
+    verified: true
+    evidence: >
+      GET /v1beta/models -> HTTP 403 on 2026-09-20. Also named in the Firebase
+      iOS SDK as `googleAIBypassProxy` in FirebaseAI/Sources/Types/Internal/APIConfig.swift.
+
+  - host: "aiplatform.googleapis.com"
+    provider: google_vertex
+    aggregator: false
+    verified: true
+    evidence: "Resolves; named in the Firebase iOS SDK APIConfig as the agent-platform endpoint."
+
+  - host: "firebasevertexai.googleapis.com"
+    provider: google_firebase_ai_logic
+    aggregator: false
+    verified: true
+    evidence: >
+      CONFIRMED from firebase-ios-sdk source (main):
+      FirebaseAI/Sources/Types/Internal/APIConfig.swift declares
+      `case firebaseProxyProd = "https://firebasevertexai.googleapis.com"`.
+      The product was renamed from "Vertex AI in Firebase" to "Firebase AI
+      Logic" and the module is now FirebaseAI, but the HOST is unchanged.
+
+  - host: "staging-firebasevertexai.sandbox.googleapis.com"
+    provider: google_firebase_ai_logic
+    aggregator: false
+    verified: true
+    evidence: "Declared as `firebaseProxyStaging` in the same APIConfig.swift (DEBUG builds only)."
+
+  - host: "api.deepseek.com"
+    provider: deepseek
+    aggregator: false
+    verified: true
+    evidence: "GET /v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.mistral.ai"
+    provider: mistral
+    aggregator: false
+    verified: true
+    evidence: "GET /v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.x.ai"
+    provider: xai
+    aggregator: false
+    verified: true
+    evidence: "GET /v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.moonshot.ai"
+    provider: moonshot
+    aggregator: false
+    verified: true
+    evidence: "GET /v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.moonshot.cn"
+    provider: moonshot
+    aggregator: false
+    verified: false
+    note: "Resolves (Aliyun). Mainland-China endpoint; not probed from a US vantage point."
+
+  - host: "openrouter.ai"
+    provider: openrouter
+    aggregator: true
+    verified: true
+    evidence: "GET /api/v1/models -> HTTP 200 (public model list) on 2026-09-20"
+
+  - host: "api.groq.com"
+    provider: groq
+    aggregator: true
+    verified: true
+    evidence: "GET /openai/v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.together.xyz"
+    provider: together
+    aggregator: true
+    verified: true
+    evidence: "GET /v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.perplexity.ai"
+    provider: perplexity
+    aggregator: false
+    verified: true
+    evidence: "GET /chat/completions -> HTTP 401 on 2026-09-20"
+
+  - host: "api.cohere.com"
+    provider: cohere
+    aggregator: false
+    verified: true
+    evidence: "GET /v2/chat -> HTTP 401 on 2026-09-20"
+
+  - host: "api.elevenlabs.io"
+    provider: elevenlabs
+    aggregator: false
+    verified: true
+    evidence: "GET /v1/voices -> HTTP 200 on 2026-09-20"
+
+  - host: "api.replicate.com"
+    provider: replicate
+    aggregator: true
+    verified: true
+    evidence: "GET /v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.fireworks.ai"
+    provider: fireworks
+    aggregator: true
+    verified: true
+    evidence: "GET /inference/v1/models -> HTTP 401 on 2026-09-20"
+
+  - host: "api.stability.ai"
+    provider: stability
+    aggregator: false
+    verified: false
+    note: "Image generation; not probed. Common in Photo & Video apps."
+
+  - host: "api-inference.huggingface.co"
+    provider: huggingface
+    aggregator: true
+    verified: false
+    note: "Not probed."
+
+  - host: "api.runpod.ai"
+    provider: runpod
+    aggregator: true
+    verified: false
+    note: "Serverless GPU host; frequently fronts a developer's own model."
+
+# -----------------------------------------------------------------------------
+# ad_attribution_broker
+# -----------------------------------------------------------------------------
+# `subtag` separates what ATT actually attaches to:
+#
+#   attribution  install attribution / MMP  -> tracking under Apple's definition
+#   ad_network   ad serving and mediation   -> tracking
+#   analytics    product analytics only     -> NOT tracking under Apple's
+#                definition, and recorded separately so it is never miscounted
+#                as such. Firebase's app-measurement.com is the canonical case.
+#
+# Domains marked `source: exodus` were taken from the Exodus Privacy tracker
+# list (https://reports.exodus-privacy.eu.org/api/trackers, 432 trackers,
+# retrieved 2026-09-20) — their published network signature, not from memory.
+ad_attribution_broker:
+
+  # --- attribution / MMP ---
+  - host: "*.appsflyer.com"
+    vendor: appsflyer
+    subtag: attribution
+    verified: true
+    source: exodus
+    evidence: "Exodus network_signature: appsflyer\\.com"
+
+  - host: "*.adjust.com"
+    vendor: adjust
+    subtag: attribution
+    verified: true
+    source: exodus
+    evidence: "Exodus network_signature: adj\\.st|adjust\\.com|go\\.link"
+  - host: "*.adj.st"
+    vendor: adjust
+    subtag: attribution
+    verified: true
+    source: exodus
+
+  - host: "api.branch.io"
+    vendor: branch
+    subtag: attribution
+    verified: true
+    source: exodus
+    evidence: "Exodus network_signature: api\\.branch\\.io"
+  - host: "*.branch.io"
+    vendor: branch
+    subtag: attribution
+    verified: false
+    note: "Broader than the Exodus signature; Branch uses several subdomains."
+
+  - host: "*.kochava.com"
+    vendor: kochava
+    subtag: attribution
+    verified: true
+    source: exodus
+    evidence: "Exodus: control\\.kochava\\.com|kvinit-prod\\.api\\.kochava\\.com"
+
+  - host: "*.singular.net"
+    vendor: singular
+    subtag: attribution
+    verified: false
+    note: "Exodus lists Singular with an EMPTY network signature — not confirmable there."
+  - host: "*.sng.link"
+    vendor: singular
+    subtag: attribution
+    verified: false
+    note: "Singular's short-link domain. Exodus has no signature for Singular; not independently confirmed."
+
+  - host: "*.tenjin.com"
+    vendor: tenjin
+    subtag: attribution
+    verified: false
+    note: "Attribution MMP. Not present in the Exodus list; carried on prior knowledge only."
+
+  # --- ad networks / mediation ---
+  - host: "graph.facebook.com"
+    vendor: meta
+    subtag: ad_network
+    verified: true
+    source: exodus
+    evidence: "Exodus (Facebook Ads / Audience / Analytics): \\.facebook\\.com"
+  - host: "*.facebook.com"
+    vendor: meta
+    subtag: ad_network
+    verified: true
+    source: exodus
+
+  - host: "*.doubleclick.net"
+    vendor: google
+    subtag: ad_network
+    verified: true
+    source: exodus
+    evidence: "Exodus (DoubleClick/AdMob): doubleclick\\.net|2mdn\\.net|dmtry\\.com|mng-ads\\.com"
+  - host: "*.2mdn.net"
+    vendor: google
+    subtag: ad_network
+    verified: true
+    source: exodus
+  - host: "googleads.g.doubleclick.net"
+    vendor: google
+    subtag: ad_network
+    verified: true
+    source: exodus
+  - host: "mobileads.google.com"
+    vendor: google_admob
+    subtag: ad_network
+    verified: true
+    source: exodus
+    evidence: "Exodus (Google AdMob): mobileads\\.google\\.com"
+
+  - host: "*.applovin.com"
+    vendor: applovin
+    subtag: ad_network
+    verified: true
+    source: exodus
+    evidence: "Exodus: applovin\\.com|applvn\\.com"
+  - host: "*.applvn.com"
+    vendor: applovin
+    subtag: ad_network
+    verified: true
+    source: exodus
+
+  - host: "*.unityads.unity3d.com"
+    vendor: unity_ads
+    subtag: ad_network
+    verified: false
+    note: "Exodus lists ironSource (now Unity) with an EMPTY signature."
+  - host: "*.unity3d.com"
+    vendor: unity
+    subtag: ad_network
+    verified: false
+    note: "Broad Unity domain — also serves non-ad traffic. Over-matching risk; confirm per observed host."
+  - host: "*.supersonicads.com"
+    vendor: ironsource
+    subtag: ad_network
+    verified: false
+    note: "Legacy ironSource ad domain. Exodus lists ironSource with an empty signature."
+  - host: "*.ironsrc.com"
+    vendor: ironsource
+    subtag: ad_network
+    verified: false
+    note: "ironSource domain. Exodus lists ironSource with an empty signature."
+
+  - host: "*.tiktokv.com"
+    vendor: tiktok
+    subtag: ad_network
+    verified: false
+    note: "TikTok business/ads SDK. Not present in the Exodus list under that name."
+  - host: "analytics.tiktok.com"
+    vendor: tiktok
+    subtag: ad_network
+    verified: false
+    note: "TikTok pixel/analytics host. Not in the Exodus list; classed ad_network pending confirmation."
+  - host: "*.pangle.io"
+    vendor: pangle
+    subtag: ad_network
+    verified: false
+    note: "Exodus lists Pangle with an EMPTY signature."
+
+  - host: "*.chartboost.com"
+    vendor: chartboost
+    subtag: ad_network
+    verified: true
+    source: exodus
+  - host: "*.vungle.com"
+    vendor: vungle
+    subtag: ad_network
+    verified: true
+    source: exodus
+  - host: "*.rayjump.com"
+    vendor: mintegral
+    subtag: ad_network
+    verified: true
+    source: exodus
+    evidence: "Exodus (Mintegral): analytics\\.rayjump\\.com|de\\.rayjump\\.com|..."
+  - host: "*.inmobi.com"
+    vendor: inmobi
+    subtag: ad_network
+    verified: true
+    source: exodus
+  - host: "*.smaato.net"
+    vendor: smaato
+    subtag: ad_network
+    verified: true
+    source: exodus
+  - host: "*.criteo.com"
+    vendor: criteo
+    subtag: ad_network
+    verified: true
+    source: exodus
+
+  # --- analytics ONLY: not tracking under Apple's definition ---
+  - host: "app-measurement.com"
+    vendor: google_firebase
+    subtag: analytics
+    verified: false
+    note: >
+      The canonical case for the analytics sub-tag. Firebase Analytics traffic
+      is NOT tracking under Apple's definition unless it is linked to
+      third-party data for advertising. Counted separately and never folded
+      into the ATT-relevant total.
+  - host: "firebaselogging-pa.googleapis.com"
+    vendor: google_firebase
+    subtag: analytics
+    verified: true
+    source: exodus
+    evidence: "Exodus (Google Firebase Analytics): firebase\\.com|firebaselogging-pa\\.googleapis\\.com"
+  - host: "*.crashlytics.com"
+    vendor: google_crashlytics
+    subtag: analytics
+    verified: true
+    source: exodus
+  - host: "*.amplitude.com"
+    vendor: amplitude
+    subtag: analytics
+    verified: true
+    source: exodus
+    evidence: "Exodus: amplitude\\.com|api\\.amplitude\\.com"
+  - host: "*.mixpanel.com"
+    vendor: mixpanel
+    subtag: analytics
+    verified: true
+    source: exodus
+  - host: "api.segment.io"
+    vendor: segment
+    subtag: analytics
+    verified: true
+    source: exodus
+  - host: "*.segment.com"
+    vendor: segment
+    subtag: analytics
+    verified: true
+    source: exodus
+  - host: "*.appboy.com"
+    vendor: braze
+    subtag: analytics
+    verified: true
+    source: exodus
+  - host: "*.braze.com"
+    vendor: braze
+    subtag: analytics
+    verified: false
+    note: "Braze's current domain (the SDK historically used appboy.com, which Exodus does list)."
+  - host: "*.onesignal.com"
+    vendor: onesignal
+    subtag: analytics
+    verified: true
+    source: exodus
+  - host: "*.sentry.io"
+    vendor: sentry
+    subtag: analytics
+    verified: false
+    note: "Exodus lists Sentry with an EMPTY signature."
+  - host: "*.bugsnag.com"
+    vendor: bugsnag
+    subtag: analytics
+    verified: false
+    note: "Crash reporting. Exodus has no signature for Bugsnag."
+
+# -----------------------------------------------------------------------------
+# first_party_infra
+# -----------------------------------------------------------------------------
+# Not enumerated: anything matching neither list above falls here by default.
+# These are the Tier 2 relay candidates — the hosts where an app's own backend
+# may be forwarding user content to an AI provider out of our view. Gao et al.
+# found ~85% of LLM-integrated iOS apps route this way, so this bucket is where
+# most of the study's evidence will be found.
+first_party_infra:
+  default: true
+  note: >
+    Apple's own infrastructure is also unmatched and lands here. It is excluded
+    from Tier 2 consideration by the ignore list below rather than by bucket,
+    because these hosts carry no app-specific user content for our purposes.
+
+# Hosts excluded from Tier 2 relay consideration entirely: platform plumbing
+# that every app contacts and that carries no AI inference.
+tier2_ignore:
+  - "*.apple.com"
+  - "*.icloud.com"
+  - "*.itunes.apple.com"
+  - "*.mzstatic.com"
+  - "*.cdn-apple.com"
+  - "*.gvt1.com"
+  - "*.gstatic.com"
+  - "*.googleapis.com/generate_204"
+  - "ocsp.digicert.com"
+  - "*.digicert.com"
+  - "*.letsencrypt.org"
+
+# -----------------------------------------------------------------------------
+# AI SDK signatures — Tier 2 group E (static, corroborating only)
+# -----------------------------------------------------------------------------
+# Matched against `Frameworks/*.framework` directory names and the CFBundleIdentifier
+# in each framework's Info.plist. Both are readable WITHOUT decryption; the
+# Mach-O __TEXT segments inside them are not (FairPlay). See
+# docs/literature_notes.md section 4.
+#
+# Group E can corroborate a Tier 2 attribution but never establish one: an SDK
+# present in a bundle does not prove it was exercised during the session.
+ai_sdks:
+  - framework: "OpenAI"
+    vendor: macpaw_openai
+    provider: openai
+    verified: false
+    note: "MacPaw/OpenAI Swift package; module name is the generic 'OpenAI', so confirm by bundle id."
+  - framework: "SwiftOpenAI"
+    vendor: swiftopenai
+    provider: openai
+    verified: false
+  - framework: "OpenAIKit"
+    vendor: openaikit
+    provider: openai
+    verified: false
+  - framework: "GoogleGenerativeAI"
+    vendor: google_generative_ai_swift
+    provider: google_gemini
+    verified: false
+    note: "google/generative-ai-swift."
+  - framework: "FirebaseAI"
+    vendor: firebase
+    provider: google_firebase_ai_logic
+    verified: true
+    evidence: >
+      Current module name in firebase-ios-sdk (FirebaseAI/Sources/...), confirmed
+      2026-09-20 while verifying firebasevertexai.googleapis.com.
+  - framework: "FirebaseVertexAI"
+    vendor: firebase
+    provider: google_firebase_ai_logic
+    verified: true
+    evidence: "Former module name, before the rename to Firebase AI Logic. Older builds carry it."
+  - framework: "AnthropicSwift"
+    vendor: community_anthropic
+    provider: anthropic
+    verified: false
+    note: "Community SDK; no official first-party Anthropic Swift SDK. Name varies by fork."
+  - framework: "SwiftAnthropic"
+    vendor: community_anthropic
+    provider: anthropic
+    verified: false
+  - framework: "ElevenLabs"
+    vendor: elevenlabs
+    provider: elevenlabs
+    verified: false
+  - framework: "ElevenLabsSwift"
+    vendor: elevenlabs
+    provider: elevenlabs
+    verified: false
+  - framework: "LangChain"
+    vendor: langchain
+    provider: ""
+    verified: false
+    note: "Provider-agnostic; presence indicates LLM use but not which provider."
+  - framework: "MLXLLM"
+    vendor: apple_mlx
+    provider: on_device
+    verified: false
+    note: >
+      MLX runs models ON DEVICE. Its presence is evidence AGAINST an outbound
+      inference call for that feature, and is recorded as such rather than as
+      an AI-relay signal.
+  - framework: "MLX"
+    vendor: apple_mlx
+    provider: on_device
+    verified: false
+
+#: Bundle-id fragments, checked against each framework's CFBundleIdentifier.
+ai_sdk_bundle_ids:
+  - fragment: "com.macpaw.openai"
+    provider: openai
+    verified: false
+  - fragment: "com.google.firebase.ai"
+    provider: google_firebase_ai_logic
+    verified: false
+  - fragment: "com.google.GoogleGenerativeAI"
+    provider: google_gemini
+    verified: false
+  - fragment: "io.elevenlabs"
+    provider: elevenlabs
+    verified: false
+
+# -----------------------------------------------------------------------------
+# Relay SDKs — static context, not evidence of AI
+# -----------------------------------------------------------------------------
+# Backend-as-a-service and serverless client SDKs. An app calling an AI provider
+# through its own backend usually does it through one of these, so their
+# presence makes a relay architecture more plausible. They are recorded beside
+# the static prediction and never change it: the pre-registered rule in
+# protocol/expectations.md §3 uses AI SDKs and endpoint literals only.
+relay_sdks:
+  - framework: "FirebaseFunctions"
+    vendor: firebase
+    verified: false
+    note: "Cloud Functions client in firebase-ios-sdk."
+  - framework: "Functions"
+    vendor: supabase
+    verified: false
+    note: "supabase-swift's Edge Functions module; generic name, confirm by bundle."
+  - framework: "Supabase"
+    vendor: supabase
+    verified: false
+  - framework: "AWSAPIPlugin"
+    vendor: aws_amplify
+    verified: false
+  - framework: "Amplify"
+    vendor: aws_amplify
+    verified: false
+  - framework: "AWSLambda"
+    vendor: aws
+    verified: false
+
+# -----------------------------------------------------------------------------
+# AI-provider traces — POST-HOC and EXPLORATORY, added 2026-11-01
+# -----------------------------------------------------------------------------
+# Written after the pre-registered signature lists above matched nothing in any
+# of the 40 sampled apps, and after an exploratory search of their readable
+# files found these names. Fixed here before the ground-truth subset was drawn
+# or any device session run. A trace is a provider, model or AI-library name in
+# a readable part of the bundle; it is evidence the app is built around a named
+# provider, not that it calls one directly. The registered prediction
+# (protocol/expectations.md §3) stays the primary result; see §6 there.
+ai_traces:
+  libraries: ["AIProxy", "GPTEncoder"]
+  patterns:
+    - 'api\.openai\.com'
+    - '\bopenai\b'
+    - '\banthropic\b'
+    - 'generativelanguage'
+    - '\bgemini-\d'
+    - '\bgpt-(3\.5|4o?|4\.1|5)\b'
+    - '\bclaude-\d'
+    - '\bdeepseek\b'
+    - '\bopenrouter\b'
+    - '\baiproxy\b'
+    - '\belevenlabs\b'
+    - 'api\.replicate'
+    - 'mistral\.ai'
+    - 'groq\.com'
+    - 'perplexity\.ai'
+    - '\bx\.ai\b'
+    - '\bdall-e\b'
+    - '\bwhisper-1\b'

@@ -1,0 +1,41 @@
+app_id,role,rank,primary_genre,ai_centrality,static_prediction,ai_trace,predicts
+APP-29,subset,1,Productivity,ai_first,no_direct_signal,true,direct
+APP-01,subset,2,Education,ai_first,no_direct_signal,true,direct
+APP-06,subset,6,Education,ai_first,no_direct_signal,false,not_direct
+APP-33,subset,7,Productivity,ai_feature,no_direct_signal,false,not_direct
+APP-32,dropped,3,Productivity,ai_first,no_direct_signal,true,direct
+APP-13,dropped,4,Photo & Video,ai_feature,no_direct_signal,true,direct
+APP-27,dropped,5,Productivity,ai_first,no_direct_signal,true,direct
+APP-15,dropped,8,Photo & Video,ai_first,no_direct_signal,false,not_direct
+APP-21,dropped,9,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-34,dropped,10,Social Networking,ai_feature,no_direct_signal,false,not_direct
+APP-40,reserve,1,Utilities,ai_first,no_direct_signal,true,direct
+APP-11,reserve,2,Lifestyle,ai_feature,no_direct_signal,true,direct
+APP-24,reserve,3,Productivity,ai_first,no_direct_signal,true,direct
+APP-39,reserve,4,Utilities,ai_feature,no_direct_signal,true,direct
+APP-14,reserve,5,Photo & Video,ai_first,no_direct_signal,true,direct
+APP-37,reserve,6,Utilities,ai_feature,no_direct_signal,true,direct
+APP-25,reserve,7,Productivity,ai_feature,no_direct_signal,false,not_direct
+APP-22,reserve,8,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-38,reserve,9,Utilities,ai_first,no_direct_signal,false,not_direct
+APP-23,reserve,10,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-26,reserve,11,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-08,reserve,12,Health & Fitness,ai_feature,no_direct_signal,false,not_direct
+APP-12,reserve,13,Photo & Video,ai_first,no_direct_signal,false,not_direct
+APP-10,reserve,14,Lifestyle,ai_first,no_direct_signal,false,not_direct
+APP-30,reserve,15,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-20,reserve,16,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-18,reserve,17,Productivity,ai_feature,no_direct_signal,false,not_direct
+APP-09,reserve,18,Health & Fitness,ai_feature,no_direct_signal,false,not_direct
+APP-07,reserve,19,Health & Fitness,ai_feature,no_direct_signal,false,not_direct
+APP-17,reserve,20,Photo & Video,ai_feature,no_direct_signal,false,not_direct
+APP-03,reserve,21,Education,ai_feature,no_direct_signal,false,not_direct
+APP-02,reserve,22,Education,ai_first,no_direct_signal,false,not_direct
+APP-36,reserve,23,Utilities,ai_first,no_direct_signal,false,not_direct
+APP-16,reserve,24,Photo & Video,ai_feature,no_direct_signal,false,not_direct
+APP-19,reserve,25,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-31,reserve,26,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-04,reserve,27,Education,ai_first,no_direct_signal,false,not_direct
+APP-35,reserve,28,Utilities,ai_first,no_direct_signal,false,not_direct
+APP-28,reserve,29,Productivity,ai_first,no_direct_signal,false,not_direct
+APP-05,reserve,30,Education,ai_feature,no_direct_signal,false,not_direct

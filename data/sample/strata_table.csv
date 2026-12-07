@@ -1,0 +1,17 @@
+stratum,primary_genre,dev_scale,processing_claim,frame_n,frame_share,allocated_n,sample_n,reserve_n
+Education|large|cloud_or_unstated,Education,large,cloud_or_unstated,3,0.017045,1,1,0
+Education|small|cloud_or_unstated,Education,small,cloud_or_unstated,21,0.119318,5,5,2
+Education|small|on_device,Education,small,on_device,1,0.005682,0,0,0
+Health & Fitness|large|cloud_or_unstated,Health & Fitness,large,cloud_or_unstated,4,0.022727,1,1,1
+Health & Fitness|small|cloud_or_unstated,Health & Fitness,small,cloud_or_unstated,9,0.051136,2,2,0
+Lifestyle|large|cloud_or_unstated,Lifestyle,large,cloud_or_unstated,1,0.005682,0,0,0
+Lifestyle|small|cloud_or_unstated,Lifestyle,small,cloud_or_unstated,9,0.051136,2,2,1
+Photo & Video|large|cloud_or_unstated,Photo & Video,large,cloud_or_unstated,12,0.068182,3,3,3
+Photo & Video|small|cloud_or_unstated,Photo & Video,small,cloud_or_unstated,15,0.085227,3,3,0
+Productivity|large|cloud_or_unstated,Productivity,large,cloud_or_unstated,8,0.045455,2,2,1
+Productivity|small|cloud_or_unstated,Productivity,small,cloud_or_unstated,60,0.340909,13,13,4
+Productivity|small|on_device,Productivity,small,on_device,5,0.028409,1,1,1
+Social Networking|small|cloud_or_unstated,Social Networking,small,cloud_or_unstated,3,0.017045,1,1,0
+Utilities|large|cloud_or_unstated,Utilities,large,cloud_or_unstated,3,0.017045,1,1,0
+Utilities|small|cloud_or_unstated,Utilities,small,cloud_or_unstated,19,0.107955,4,4,1
+Utilities|small|on_device,Utilities,small,on_device,3,0.017045,1,1,1

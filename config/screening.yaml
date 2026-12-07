@@ -1,0 +1,43 @@
+# Automated screening. Fixed 2026-10-20, before any app was classified.
+# The rules these numbers plug into are protocol/inclusion_criteria.md §6 and §8.
+
+prefilter:
+  # auto_include: names an AI provider, matches at least this many distinct AI
+  # keywords, and has no on-device or ambiguous processing language. Settles I3
+  # only; the LLM still screens the row.
+  include_min_ai_keywords: 3
+  # auto_exclude: matches at most this many AI keywords, all of them weak, and
+  # names no provider. Recorded as X4 with no LLM call.
+  # Was 1 until 2026-10-21, when the audit found 11 of 15 auto-excluded apps
+  # eligible. 0 turns the tier off, since every subsample app matches at least
+  # one keyword; the rows it had excluded go to the LLM screen instead.
+  exclude_max_ai_keywords: 0
+  weak_ai_keywords: ["ai", "a.i."]
+
+# Chosen on 30 frame apps outside the subsample (make screen-dev,
+# data/frame/screen_dev.json) before the subsample run that was validated.
+# Low effort routed the same share but twice excluded an app for an on-device
+# claim, which section 3 forbids.
+classifier:
+  model: claude-haiku-5-5
+  effort: medium
+  max_tokens: 8000
+
+# Drafts worksheet rows for me to confirm (make screen-draft). A different model
+# from the classifier, so a draft is never the screen grading itself.
+drafter:
+  model: claude-sonnet-5-5
+  effort: medium
+  max_tokens: 16000
+
+validation:
+  n: 40
+  seed: 20261020
+  # agreement on confirm_include
+  stands_at: 0.90   # at or above: the automated screen stands
+  revise_at: 0.80   # at or above, below stands_at: revise and re-validate on a fresh draw
+                    # below: abandon automated screening
+
+audit:
+  n_per_tier: 15
+  seed: 20261020

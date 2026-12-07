@@ -1,0 +1,7 @@
+# Privacy-policy coding (make policy-code). Fixed 2026-12-07, before any policy
+# was coded. The same model and effort as the screening classifier; every row is
+# then confirmed by me, so agreement with my coding is reported, not sampled.
+coder:
+  model: claude-haiku-5-5
+  effort: medium
+  max_tokens: 8000

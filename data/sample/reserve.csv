@@ -1,0 +1,16 @@
+reserve_id,frame_id,primary_genre,dev_scale,processing_claim,stratum,content_advisory_rating,coppa_candidate,ai_centrality,ai_centrality_justification,category_rank
+RES-01,FRAME-1383,Education,small,cloud_or_unstated,Education|small|cloud_or_unstated,17+,false,ai_first,screening (draft+human); quote in private record,1
+RES-02,FRAME-463,Education,small,cloud_or_unstated,Education|small|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,2
+RES-03,FRAME-691,Health & Fitness,large,cloud_or_unstated,Health & Fitness|large|cloud_or_unstated,4+,true,ai_feature,screening (llm); quote in private record,1
+RES-04,FRAME-1748,Lifestyle,small,cloud_or_unstated,Lifestyle|small|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,1
+RES-05,FRAME-070,Photo & Video,large,cloud_or_unstated,Photo & Video|large|cloud_or_unstated,17+,false,ai_feature,screening (llm); quote in private record,1
+RES-06,FRAME-099,Photo & Video,large,cloud_or_unstated,Photo & Video|large|cloud_or_unstated,17+,false,ai_feature,screening (llm); quote in private record,2
+RES-07,FRAME-648,Photo & Video,large,cloud_or_unstated,Photo & Video|large|cloud_or_unstated,4+,true,ai_first,screening (llm); quote in private record,3
+RES-08,FRAME-1033,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,12+,false,ai_first,screening (draft+human); quote in private record,1
+RES-09,FRAME-1661,Productivity,small,on_device,Productivity|small|on_device,17+,false,ai_first,screening (draft+human); quote in private record,2
+RES-10,FRAME-1741,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,17+,false,ai_first,screening (draft+human); quote in private record,3
+RES-11,FRAME-1968,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,9+,true,ai_first,screening (draft+human); quote in private record,4
+RES-12,FRAME-2249,Productivity,small,cloud_or_unstated,Productivity|small|cloud_or_unstated,12+,false,ai_first,screening (llm); quote in private record,5
+RES-13,FRAME-387,Productivity,large,cloud_or_unstated,Productivity|large|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,6
+RES-14,FRAME-1483,Utilities,small,cloud_or_unstated,Utilities|small|cloud_or_unstated,4+,true,ai_first,screening (draft+human); quote in private record,1
+RES-15,FRAME-1569,Utilities,small,on_device,Utilities|small|on_device,12+,false,ai_first,screening (draft+human); quote in private record,2

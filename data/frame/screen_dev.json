@@ -1,0 +1,98 @@
+{
+  "frame_ids": [
+    "FRAME-084",
+    "FRAME-1071",
+    "FRAME-1082",
+    "FRAME-1099",
+    "FRAME-1108",
+    "FRAME-1132",
+    "FRAME-1172",
+    "FRAME-1205",
+    "FRAME-1215",
+    "FRAME-1225",
+    "FRAME-1325",
+    "FRAME-1333",
+    "FRAME-1501",
+    "FRAME-1543",
+    "FRAME-1567",
+    "FRAME-1751",
+    "FRAME-1820",
+    "FRAME-1904",
+    "FRAME-2047",
+    "FRAME-2108",
+    "FRAME-2140",
+    "FRAME-2146",
+    "FRAME-2189",
+    "FRAME-2192",
+    "FRAME-2227",
+    "FRAME-2283",
+    "FRAME-2439",
+    "FRAME-711",
+    "FRAME-894",
+    "FRAME-907"
+  ],
+  "n": 30,
+  "runs": {
+    "v1-low": {
+      "confidence": {
+        "high": 2,
+        "low": 13,
+        "medium": 15
+      },
+      "criteria_sha": "ab6641346c52b06c",
+      "effort": "low",
+      "include": 26,
+      "input_tokens": 280274,
+      "model": "claude-haiku-5-5",
+      "output_tokens": 28018,
+      "prompt_sha": "69b3294683f52041",
+      "quote_failures": 1,
+      "routed": 14,
+      "routed_by_reason": {
+        "include=false with no exclusion code": 2,
+        "low confidence": 13,
+        "quote not on page": 1
+      }
+    },
+    "v2-low": {
+      "confidence": {
+        "high": 7,
+        "low": 8,
+        "medium": 15
+      },
+      "criteria_sha": "7d579a2f5ec2e33e",
+      "effort": "low",
+      "include": 26,
+      "input_tokens": 288194,
+      "model": "claude-haiku-5-5",
+      "output_tokens": 36905,
+      "prompt_sha": "a03cc58955499605",
+      "quote_failures": 0,
+      "routed": 8,
+      "routed_by_reason": {
+        "include=false with no exclusion code": 1,
+        "low confidence": 8
+      }
+    },
+    "v2-medium": {
+      "confidence": {
+        "high": 13,
+        "low": 8,
+        "medium": 9
+      },
+      "criteria_sha": "7d579a2f5ec2e33e",
+      "effort": "medium",
+      "include": 28,
+      "input_tokens": 288194,
+      "model": "claude-haiku-5-5",
+      "output_tokens": 65448,
+      "prompt_sha": "a03cc58955499605",
+      "quote_failures": 0,
+      "routed": 8,
+      "routed_by_reason": {
+        "low confidence": 8
+      }
+    }
+  },
+  "seed": 20261020
+}

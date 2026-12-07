@@ -1,0 +1,27 @@
+{
+  "derivation": "ceil((40 + 15) / 0.275)",
+  "first_stage_keywords_commit": "43b01d1",
+  "n": 200,
+  "seed": 20261020,
+  "stratified_on": "primary_genre x dev_scale",
+  "supplement": {
+    "frame_ids": [
+      "FRAME-1774",
+      "FRAME-183",
+      "FRAME-1840",
+      "FRAME-212",
+      "FRAME-2376",
+      "FRAME-264",
+      "FRAME-307",
+      "FRAME-586",
+      "FRAME-636"
+    ],
+    "n": 9,
+    "newly_passing": 83,
+    "reason": "keyword revision after the rejected-app audit exceeded its 10% rule",
+    "sampling_rate": "200/1755",
+    "seed": 20261021,
+    "stratified_on": "primary_genre x dev_scale"
+  },
+  "target_n": 200
+}
